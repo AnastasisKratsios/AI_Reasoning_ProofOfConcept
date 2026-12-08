@@ -1,0 +1,6554 @@
+[
+  {
+    "k": 6,
+    "q": 4,
+    "task": "detect",
+    "multiplier": 1,
+    "seed": 17,
+    "initialization_seed": 17,
+    "initialization_attempts": 1,
+    "initialization": "calibrated",
+    "activation_calibration": [
+      {
+        "layer": 0,
+        "constant_neurons": 0,
+        "total_neurons": 30
+      },
+      {
+        "layer": 1,
+        "constant_neurons": 0,
+        "total_neurons": 15
+      },
+      {
+        "layer": 2,
+        "constant_neurons": 0,
+        "total_neurons": 40
+      },
+      {
+        "layer": 3,
+        "constant_neurons": 0,
+        "total_neurons": 20
+      },
+      {
+        "layer": 4,
+        "constant_neurons": 6,
+        "total_neurons": 16
+      },
+      {
+        "layer": 5,
+        "constant_neurons": 6,
+        "total_neurons": 16
+      },
+      {
+        "layer": 6,
+        "constant_neurons": 3,
+        "total_neurons": 8
+      },
+      {
+        "layer": 7,
+        "constant_neurons": 3,
+        "total_neurons": 8
+      },
+      {
+        "layer": 8,
+        "constant_neurons": 1,
+        "total_neurons": 4
+      },
+      {
+        "layer": 9,
+        "constant_neurons": 1,
+        "total_neurons": 4
+      },
+      {
+        "layer": 10,
+        "constant_neurons": 0,
+        "total_neurons": 2
+      },
+      {
+        "layer": 11,
+        "constant_neurons": 0,
+        "total_neurons": 2
+      },
+      {
+        "layer": 12,
+        "constant_neurons": 0,
+        "total_neurons": 1
+      },
+      {
+        "layer": 13,
+        "constant_neurons": 0,
+        "total_neurons": 1
+      }
+    ],
+    "initial_output_std": 0.7759196758270264,
+    "parameter_count": 374,
+    "final_nonzero_count": 374,
+    "hidden_widths": [
+      30,
+      15,
+      40,
+      20,
+      16,
+      16,
+      8,
+      8,
+      4,
+      4,
+      2,
+      2,
+      1,
+      1
+    ],
+    "best_epoch": 65,
+    "epochs_run": 80,
+    "best_validation_loss": 0.399513840675354,
+    "training_seconds": 4.326072304000036,
+    "count_loss_scale": 1.0
+  },
+  {
+    "k": 6,
+    "q": 4,
+    "task": "detect",
+    "multiplier": 1,
+    "seed": 29,
+    "initialization_seed": 29,
+    "initialization_attempts": 1,
+    "initialization": "calibrated",
+    "activation_calibration": [
+      {
+        "layer": 0,
+        "constant_neurons": 0,
+        "total_neurons": 30
+      },
+      {
+        "layer": 1,
+        "constant_neurons": 0,
+        "total_neurons": 15
+      },
+      {
+        "layer": 2,
+        "constant_neurons": 0,
+        "total_neurons": 40
+      },
+      {
+        "layer": 3,
+        "constant_neurons": 0,
+        "total_neurons": 20
+      },
+      {
+        "layer": 4,
+        "constant_neurons": 6,
+        "total_neurons": 16
+      },
+      {
+        "layer": 5,
+        "constant_neurons": 6,
+        "total_neurons": 16
+      },
+      {
+        "layer": 6,
+        "constant_neurons": 3,
+        "total_neurons": 8
+      },
+      {
+        "layer": 7,
+        "constant_neurons": 3,
+        "total_neurons": 8
+      },
+      {
+        "layer": 8,
+        "constant_neurons": 1,
+        "total_neurons": 4
+      },
+      {
+        "layer": 9,
+        "constant_neurons": 1,
+        "total_neurons": 4
+      },
+      {
+        "layer": 10,
+        "constant_neurons": 0,
+        "total_neurons": 2
+      },
+      {
+        "layer": 11,
+        "constant_neurons": 0,
+        "total_neurons": 2
+      },
+      {
+        "layer": 12,
+        "constant_neurons": 0,
+        "total_neurons": 1
+      },
+      {
+        "layer": 13,
+        "constant_neurons": 0,
+        "total_neurons": 1
+      }
+    ],
+    "initial_output_std": 0.8455875515937805,
+    "parameter_count": 374,
+    "final_nonzero_count": 374,
+    "hidden_widths": [
+      30,
+      15,
+      40,
+      20,
+      16,
+      16,
+      8,
+      8,
+      4,
+      4,
+      2,
+      2,
+      1,
+      1
+    ],
+    "best_epoch": 12,
+    "epochs_run": 27,
+    "best_validation_loss": 0.47474461793899536,
+    "training_seconds": 1.3979191160001392,
+    "count_loss_scale": 1.0
+  },
+  {
+    "k": 6,
+    "q": 4,
+    "task": "detect",
+    "multiplier": 1,
+    "seed": 43,
+    "initialization_seed": 43,
+    "initialization_attempts": 1,
+    "initialization": "calibrated",
+    "activation_calibration": [
+      {
+        "layer": 0,
+        "constant_neurons": 0,
+        "total_neurons": 30
+      },
+      {
+        "layer": 1,
+        "constant_neurons": 0,
+        "total_neurons": 15
+      },
+      {
+        "layer": 2,
+        "constant_neurons": 0,
+        "total_neurons": 40
+      },
+      {
+        "layer": 3,
+        "constant_neurons": 0,
+        "total_neurons": 20
+      },
+      {
+        "layer": 4,
+        "constant_neurons": 6,
+        "total_neurons": 16
+      },
+      {
+        "layer": 5,
+        "constant_neurons": 6,
+        "total_neurons": 16
+      },
+      {
+        "layer": 6,
+        "constant_neurons": 3,
+        "total_neurons": 8
+      },
+      {
+        "layer": 7,
+        "constant_neurons": 3,
+        "total_neurons": 8
+      },
+      {
+        "layer": 8,
+        "constant_neurons": 1,
+        "total_neurons": 4
+      },
+      {
+        "layer": 9,
+        "constant_neurons": 1,
+        "total_neurons": 4
+      },
+      {
+        "layer": 10,
+        "constant_neurons": 0,
+        "total_neurons": 2
+      },
+      {
+        "layer": 11,
+        "constant_neurons": 0,
+        "total_neurons": 2
+      },
+      {
+        "layer": 12,
+        "constant_neurons": 0,
+        "total_neurons": 1
+      },
+      {
+        "layer": 13,
+        "constant_neurons": 0,
+        "total_neurons": 1
+      }
+    ],
+    "initial_output_std": 0.5638028979301453,
+    "parameter_count": 374,
+    "final_nonzero_count": 374,
+    "hidden_widths": [
+      30,
+      15,
+      40,
+      20,
+      16,
+      16,
+      8,
+      8,
+      4,
+      4,
+      2,
+      2,
+      1,
+      1
+    ],
+    "best_epoch": 61,
+    "epochs_run": 76,
+    "best_validation_loss": 0.26816949248313904,
+    "training_seconds": 3.951313540000001,
+    "count_loss_scale": 1.0
+  },
+  {
+    "k": 6,
+    "q": 4,
+    "task": "detect",
+    "multiplier": 5,
+    "seed": 17,
+    "initialization_seed": 17,
+    "initialization_attempts": 1,
+    "initialization": "calibrated",
+    "activation_calibration": [
+      {
+        "layer": 0,
+        "constant_neurons": 0,
+        "total_neurons": 30
+      },
+      {
+        "layer": 1,
+        "constant_neurons": 0,
+        "total_neurons": 15
+      },
+      {
+        "layer": 2,
+        "constant_neurons": 0,
+        "total_neurons": 40
+      },
+      {
+        "layer": 3,
+        "constant_neurons": 0,
+        "total_neurons": 20
+      },
+      {
+        "layer": 4,
+        "constant_neurons": 0,
+        "total_neurons": 16
+      },
+      {
+        "layer": 5,
+        "constant_neurons": 0,
+        "total_neurons": 16
+      },
+      {
+        "layer": 6,
+        "constant_neurons": 0,
+        "total_neurons": 8
+      },
+      {
+        "layer": 7,
+        "constant_neurons": 0,
+        "total_neurons": 8
+      },
+      {
+        "layer": 8,
+        "constant_neurons": 0,
+        "total_neurons": 4
+      },
+      {
+        "layer": 9,
+        "constant_neurons": 0,
+        "total_neurons": 4
+      },
+      {
+        "layer": 10,
+        "constant_neurons": 0,
+        "total_neurons": 2
+      },
+      {
+        "layer": 11,
+        "constant_neurons": 0,
+        "total_neurons": 2
+      },
+      {
+        "layer": 12,
+        "constant_neurons": 0,
+        "total_neurons": 1
+      },
+      {
+        "layer": 13,
+        "constant_neurons": 0,
+        "total_neurons": 1
+      }
+    ],
+    "initial_output_std": 0.4512372314929962,
+    "parameter_count": 1870,
+    "final_nonzero_count": 1870,
+    "hidden_widths": [
+      30,
+      15,
+      40,
+      20,
+      16,
+      16,
+      8,
+      8,
+      4,
+      4,
+      2,
+      2,
+      1,
+      1
+    ],
+    "best_epoch": 80,
+    "epochs_run": 80,
+    "best_validation_loss": 0.1969975233078003,
+    "training_seconds": 4.256803222999906,
+    "count_loss_scale": 1.0
+  },
+  {
+    "k": 6,
+    "q": 4,
+    "task": "detect",
+    "multiplier": 5,
+    "seed": 29,
+    "initialization_seed": 29,
+    "initialization_attempts": 1,
+    "initialization": "calibrated",
+    "activation_calibration": [
+      {
+        "layer": 0,
+        "constant_neurons": 0,
+        "total_neurons": 30
+      },
+      {
+        "layer": 1,
+        "constant_neurons": 0,
+        "total_neurons": 15
+      },
+      {
+        "layer": 2,
+        "constant_neurons": 0,
+        "total_neurons": 40
+      },
+      {
+        "layer": 3,
+        "constant_neurons": 0,
+        "total_neurons": 20
+      },
+      {
+        "layer": 4,
+        "constant_neurons": 0,
+        "total_neurons": 16
+      },
+      {
+        "layer": 5,
+        "constant_neurons": 0,
+        "total_neurons": 16
+      },
+      {
+        "layer": 6,
+        "constant_neurons": 0,
+        "total_neurons": 8
+      },
+      {
+        "layer": 7,
+        "constant_neurons": 0,
+        "total_neurons": 8
+      },
+      {
+        "layer": 8,
+        "constant_neurons": 0,
+        "total_neurons": 4
+      },
+      {
+        "layer": 9,
+        "constant_neurons": 0,
+        "total_neurons": 4
+      },
+      {
+        "layer": 10,
+        "constant_neurons": 0,
+        "total_neurons": 2
+      },
+      {
+        "layer": 11,
+        "constant_neurons": 0,
+        "total_neurons": 2
+      },
+      {
+        "layer": 12,
+        "constant_neurons": 0,
+        "total_neurons": 1
+      },
+      {
+        "layer": 13,
+        "constant_neurons": 0,
+        "total_neurons": 1
+      }
+    ],
+    "initial_output_std": 0.43542537093162537,
+    "parameter_count": 1870,
+    "final_nonzero_count": 1870,
+    "hidden_widths": [
+      30,
+      15,
+      40,
+      20,
+      16,
+      16,
+      8,
+      8,
+      4,
+      4,
+      2,
+      2,
+      1,
+      1
+    ],
+    "best_epoch": 76,
+    "epochs_run": 80,
+    "best_validation_loss": 0.21294233202934265,
+    "training_seconds": 4.248237071999938,
+    "count_loss_scale": 1.0
+  },
+  {
+    "k": 6,
+    "q": 4,
+    "task": "detect",
+    "multiplier": 5,
+    "seed": 43,
+    "initialization_seed": 43,
+    "initialization_attempts": 1,
+    "initialization": "calibrated",
+    "activation_calibration": [
+      {
+        "layer": 0,
+        "constant_neurons": 0,
+        "total_neurons": 30
+      },
+      {
+        "layer": 1,
+        "constant_neurons": 0,
+        "total_neurons": 15
+      },
+      {
+        "layer": 2,
+        "constant_neurons": 0,
+        "total_neurons": 40
+      },
+      {
+        "layer": 3,
+        "constant_neurons": 0,
+        "total_neurons": 20
+      },
+      {
+        "layer": 4,
+        "constant_neurons": 0,
+        "total_neurons": 16
+      },
+      {
+        "layer": 5,
+        "constant_neurons": 0,
+        "total_neurons": 16
+      },
+      {
+        "layer": 6,
+        "constant_neurons": 0,
+        "total_neurons": 8
+      },
+      {
+        "layer": 7,
+        "constant_neurons": 0,
+        "total_neurons": 8
+      },
+      {
+        "layer": 8,
+        "constant_neurons": 0,
+        "total_neurons": 4
+      },
+      {
+        "layer": 9,
+        "constant_neurons": 0,
+        "total_neurons": 4
+      },
+      {
+        "layer": 10,
+        "constant_neurons": 0,
+        "total_neurons": 2
+      },
+      {
+        "layer": 11,
+        "constant_neurons": 0,
+        "total_neurons": 2
+      },
+      {
+        "layer": 12,
+        "constant_neurons": 0,
+        "total_neurons": 1
+      },
+      {
+        "layer": 13,
+        "constant_neurons": 0,
+        "total_neurons": 1
+      }
+    ],
+    "initial_output_std": 0.9871842861175537,
+    "parameter_count": 1870,
+    "final_nonzero_count": 1870,
+    "hidden_widths": [
+      30,
+      15,
+      40,
+      20,
+      16,
+      16,
+      8,
+      8,
+      4,
+      4,
+      2,
+      2,
+      1,
+      1
+    ],
+    "best_epoch": 80,
+    "epochs_run": 80,
+    "best_validation_loss": 0.25000303983688354,
+    "training_seconds": 4.552188006000051,
+    "count_loss_scale": 1.0
+  },
+  {
+    "k": 6,
+    "q": 4,
+    "task": "count",
+    "multiplier": 1,
+    "seed": 17,
+    "initialization_seed": 17,
+    "initialization_attempts": 1,
+    "initialization": "calibrated",
+    "activation_calibration": [
+      {
+        "layer": 0,
+        "constant_neurons": 0,
+        "total_neurons": 30
+      },
+      {
+        "layer": 1,
+        "constant_neurons": 0,
+        "total_neurons": 15
+      },
+      {
+        "layer": 2,
+        "constant_neurons": 0,
+        "total_neurons": 40
+      },
+      {
+        "layer": 3,
+        "constant_neurons": 0,
+        "total_neurons": 20
+      }
+    ],
+    "initial_output_std": 0.4227452576160431,
+    "parameter_count": 250,
+    "final_nonzero_count": 250,
+    "hidden_widths": [
+      30,
+      15,
+      40,
+      20
+    ],
+    "best_epoch": 80,
+    "epochs_run": 80,
+    "best_validation_loss": 0.166573166847229,
+    "training_seconds": 2.206831247000082,
+    "count_loss_scale": 2.708810567855835
+  },
+  {
+    "k": 6,
+    "q": 4,
+    "task": "count",
+    "multiplier": 1,
+    "seed": 29,
+    "initialization_seed": 29,
+    "initialization_attempts": 1,
+    "initialization": "calibrated",
+    "activation_calibration": [
+      {
+        "layer": 0,
+        "constant_neurons": 0,
+        "total_neurons": 30
+      },
+      {
+        "layer": 1,
+        "constant_neurons": 0,
+        "total_neurons": 15
+      },
+      {
+        "layer": 2,
+        "constant_neurons": 0,
+        "total_neurons": 40
+      },
+      {
+        "layer": 3,
+        "constant_neurons": 0,
+        "total_neurons": 20
+      }
+    ],
+    "initial_output_std": 0.3225363790988922,
+    "parameter_count": 250,
+    "final_nonzero_count": 250,
+    "hidden_widths": [
+      30,
+      15,
+      40,
+      20
+    ],
+    "best_epoch": 80,
+    "epochs_run": 80,
+    "best_validation_loss": 0.24259714782238007,
+    "training_seconds": 2.218701226000121,
+    "count_loss_scale": 2.708810567855835
+  },
+  {
+    "k": 6,
+    "q": 4,
+    "task": "count",
+    "multiplier": 1,
+    "seed": 43,
+    "initialization_seed": 43,
+    "initialization_attempts": 1,
+    "initialization": "calibrated",
+    "activation_calibration": [
+      {
+        "layer": 0,
+        "constant_neurons": 0,
+        "total_neurons": 30
+      },
+      {
+        "layer": 1,
+        "constant_neurons": 0,
+        "total_neurons": 15
+      },
+      {
+        "layer": 2,
+        "constant_neurons": 0,
+        "total_neurons": 40
+      },
+      {
+        "layer": 3,
+        "constant_neurons": 0,
+        "total_neurons": 20
+      }
+    ],
+    "initial_output_std": 0.334817111492157,
+    "parameter_count": 250,
+    "final_nonzero_count": 250,
+    "hidden_widths": [
+      30,
+      15,
+      40,
+      20
+    ],
+    "best_epoch": 79,
+    "epochs_run": 80,
+    "best_validation_loss": 0.26774266362190247,
+    "training_seconds": 2.430607931000168,
+    "count_loss_scale": 2.708810567855835
+  },
+  {
+    "k": 6,
+    "q": 4,
+    "task": "count",
+    "multiplier": 5,
+    "seed": 17,
+    "initialization_seed": 17,
+    "initialization_attempts": 1,
+    "initialization": "calibrated",
+    "activation_calibration": [
+      {
+        "layer": 0,
+        "constant_neurons": 0,
+        "total_neurons": 30
+      },
+      {
+        "layer": 1,
+        "constant_neurons": 0,
+        "total_neurons": 15
+      },
+      {
+        "layer": 2,
+        "constant_neurons": 0,
+        "total_neurons": 40
+      },
+      {
+        "layer": 3,
+        "constant_neurons": 0,
+        "total_neurons": 20
+      }
+    ],
+    "initial_output_std": 0.3635755181312561,
+    "parameter_count": 1250,
+    "final_nonzero_count": 1250,
+    "hidden_widths": [
+      30,
+      15,
+      40,
+      20
+    ],
+    "best_epoch": 79,
+    "epochs_run": 80,
+    "best_validation_loss": 0.2232288271188736,
+    "training_seconds": 2.8513410519999525,
+    "count_loss_scale": 2.708810567855835
+  },
+  {
+    "k": 6,
+    "q": 4,
+    "task": "count",
+    "multiplier": 5,
+    "seed": 29,
+    "initialization_seed": 29,
+    "initialization_attempts": 1,
+    "initialization": "calibrated",
+    "activation_calibration": [
+      {
+        "layer": 0,
+        "constant_neurons": 0,
+        "total_neurons": 30
+      },
+      {
+        "layer": 1,
+        "constant_neurons": 0,
+        "total_neurons": 15
+      },
+      {
+        "layer": 2,
+        "constant_neurons": 0,
+        "total_neurons": 40
+      },
+      {
+        "layer": 3,
+        "constant_neurons": 0,
+        "total_neurons": 20
+      }
+    ],
+    "initial_output_std": 0.39694714546203613,
+    "parameter_count": 1250,
+    "final_nonzero_count": 1250,
+    "hidden_widths": [
+      30,
+      15,
+      40,
+      20
+    ],
+    "best_epoch": 80,
+    "epochs_run": 80,
+    "best_validation_loss": 0.22395850718021393,
+    "training_seconds": 2.1785685750000994,
+    "count_loss_scale": 2.708810567855835
+  },
+  {
+    "k": 6,
+    "q": 4,
+    "task": "count",
+    "multiplier": 5,
+    "seed": 43,
+    "initialization_seed": 43,
+    "initialization_attempts": 1,
+    "initialization": "calibrated",
+    "activation_calibration": [
+      {
+        "layer": 0,
+        "constant_neurons": 0,
+        "total_neurons": 30
+      },
+      {
+        "layer": 1,
+        "constant_neurons": 0,
+        "total_neurons": 15
+      },
+      {
+        "layer": 2,
+        "constant_neurons": 0,
+        "total_neurons": 40
+      },
+      {
+        "layer": 3,
+        "constant_neurons": 0,
+        "total_neurons": 20
+      }
+    ],
+    "initial_output_std": 0.4487229883670807,
+    "parameter_count": 1250,
+    "final_nonzero_count": 1250,
+    "hidden_widths": [
+      30,
+      15,
+      40,
+      20
+    ],
+    "best_epoch": 79,
+    "epochs_run": 80,
+    "best_validation_loss": 0.21540497243404388,
+    "training_seconds": 2.1431559330001164,
+    "count_loss_scale": 2.708810567855835
+  },
+  {
+    "k": 8,
+    "q": 4,
+    "task": "detect",
+    "multiplier": 1,
+    "seed": 17,
+    "initialization_seed": 17,
+    "initialization_attempts": 1,
+    "initialization": "calibrated",
+    "activation_calibration": [
+      {
+        "layer": 0,
+        "constant_neurons": 0,
+        "total_neurons": 56
+      },
+      {
+        "layer": 1,
+        "constant_neurons": 0,
+        "total_neurons": 28
+      },
+      {
+        "layer": 2,
+        "constant_neurons": 0,
+        "total_neurons": 112
+      },
+      {
+        "layer": 3,
+        "constant_neurons": 0,
+        "total_neurons": 56
+      },
+      {
+        "layer": 4,
+        "constant_neurons": 4,
+        "total_neurons": 32
+      },
+      {
+        "layer": 5,
+        "constant_neurons": 4,
+        "total_neurons": 32
+      },
+      {
+        "layer": 6,
+        "constant_neurons": 2,
+        "total_neurons": 16
+      },
+      {
+        "layer": 7,
+        "constant_neurons": 2,
+        "total_neurons": 16
+      },
+      {
+        "layer": 8,
+        "constant_neurons": 1,
+        "total_neurons": 8
+      },
+      {
+        "layer": 9,
+        "constant_neurons": 1,
+        "total_neurons": 8
+      },
+      {
+        "layer": 10,
+        "constant_neurons": 0,
+        "total_neurons": 4
+      },
+      {
+        "layer": 11,
+        "constant_neurons": 0,
+        "total_neurons": 4
+      },
+      {
+        "layer": 12,
+        "constant_neurons": 0,
+        "total_neurons": 2
+      },
+      {
+        "layer": 13,
+        "constant_neurons": 0,
+        "total_neurons": 2
+      },
+      {
+        "layer": 14,
+        "constant_neurons": 0,
+        "total_neurons": 1
+      },
+      {
+        "layer": 15,
+        "constant_neurons": 0,
+        "total_neurons": 1
+      }
+    ],
+    "initial_output_std": 0.1380985975265503,
+    "parameter_count": 868,
+    "final_nonzero_count": 868,
+    "hidden_widths": [
+      56,
+      28,
+      112,
+      56,
+      32,
+      32,
+      16,
+      16,
+      8,
+      8,
+      4,
+      4,
+      2,
+      2,
+      1,
+      1
+    ],
+    "best_epoch": 22,
+    "epochs_run": 37,
+    "best_validation_loss": 0.31146910786628723,
+    "training_seconds": 2.313483513999927,
+    "count_loss_scale": 1.0
+  },
+  {
+    "k": 8,
+    "q": 4,
+    "task": "detect",
+    "multiplier": 1,
+    "seed": 29,
+    "initialization_seed": 29,
+    "initialization_attempts": 1,
+    "initialization": "calibrated",
+    "activation_calibration": [
+      {
+        "layer": 0,
+        "constant_neurons": 0,
+        "total_neurons": 56
+      },
+      {
+        "layer": 1,
+        "constant_neurons": 0,
+        "total_neurons": 28
+      },
+      {
+        "layer": 2,
+        "constant_neurons": 0,
+        "total_neurons": 112
+      },
+      {
+        "layer": 3,
+        "constant_neurons": 0,
+        "total_neurons": 56
+      },
+      {
+        "layer": 4,
+        "constant_neurons": 4,
+        "total_neurons": 32
+      },
+      {
+        "layer": 5,
+        "constant_neurons": 4,
+        "total_neurons": 32
+      },
+      {
+        "layer": 6,
+        "constant_neurons": 2,
+        "total_neurons": 16
+      },
+      {
+        "layer": 7,
+        "constant_neurons": 2,
+        "total_neurons": 16
+      },
+      {
+        "layer": 8,
+        "constant_neurons": 1,
+        "total_neurons": 8
+      },
+      {
+        "layer": 9,
+        "constant_neurons": 1,
+        "total_neurons": 8
+      },
+      {
+        "layer": 10,
+        "constant_neurons": 0,
+        "total_neurons": 4
+      },
+      {
+        "layer": 11,
+        "constant_neurons": 0,
+        "total_neurons": 4
+      },
+      {
+        "layer": 12,
+        "constant_neurons": 0,
+        "total_neurons": 2
+      },
+      {
+        "layer": 13,
+        "constant_neurons": 0,
+        "total_neurons": 2
+      },
+      {
+        "layer": 14,
+        "constant_neurons": 0,
+        "total_neurons": 1
+      },
+      {
+        "layer": 15,
+        "constant_neurons": 0,
+        "total_neurons": 1
+      }
+    ],
+    "initial_output_std": 0.3062639832496643,
+    "parameter_count": 868,
+    "final_nonzero_count": 868,
+    "hidden_widths": [
+      56,
+      28,
+      112,
+      56,
+      32,
+      32,
+      16,
+      16,
+      8,
+      8,
+      4,
+      4,
+      2,
+      2,
+      1,
+      1
+    ],
+    "best_epoch": 19,
+    "epochs_run": 34,
+    "best_validation_loss": 0.347767174243927,
+    "training_seconds": 2.09075691299995,
+    "count_loss_scale": 1.0
+  },
+  {
+    "k": 8,
+    "q": 4,
+    "task": "detect",
+    "multiplier": 1,
+    "seed": 43,
+    "initialization_seed": 43,
+    "initialization_attempts": 1,
+    "initialization": "calibrated",
+    "activation_calibration": [
+      {
+        "layer": 0,
+        "constant_neurons": 0,
+        "total_neurons": 56
+      },
+      {
+        "layer": 1,
+        "constant_neurons": 0,
+        "total_neurons": 28
+      },
+      {
+        "layer": 2,
+        "constant_neurons": 0,
+        "total_neurons": 112
+      },
+      {
+        "layer": 3,
+        "constant_neurons": 0,
+        "total_neurons": 56
+      },
+      {
+        "layer": 4,
+        "constant_neurons": 4,
+        "total_neurons": 32
+      },
+      {
+        "layer": 5,
+        "constant_neurons": 4,
+        "total_neurons": 32
+      },
+      {
+        "layer": 6,
+        "constant_neurons": 2,
+        "total_neurons": 16
+      },
+      {
+        "layer": 7,
+        "constant_neurons": 2,
+        "total_neurons": 16
+      },
+      {
+        "layer": 8,
+        "constant_neurons": 1,
+        "total_neurons": 8
+      },
+      {
+        "layer": 9,
+        "constant_neurons": 1,
+        "total_neurons": 8
+      },
+      {
+        "layer": 10,
+        "constant_neurons": 0,
+        "total_neurons": 4
+      },
+      {
+        "layer": 11,
+        "constant_neurons": 0,
+        "total_neurons": 4
+      },
+      {
+        "layer": 12,
+        "constant_neurons": 0,
+        "total_neurons": 2
+      },
+      {
+        "layer": 13,
+        "constant_neurons": 0,
+        "total_neurons": 2
+      },
+      {
+        "layer": 14,
+        "constant_neurons": 0,
+        "total_neurons": 1
+      },
+      {
+        "layer": 15,
+        "constant_neurons": 0,
+        "total_neurons": 1
+      }
+    ],
+    "initial_output_std": 0.5907788276672363,
+    "parameter_count": 868,
+    "final_nonzero_count": 868,
+    "hidden_widths": [
+      56,
+      28,
+      112,
+      56,
+      32,
+      32,
+      16,
+      16,
+      8,
+      8,
+      4,
+      4,
+      2,
+      2,
+      1,
+      1
+    ],
+    "best_epoch": 52,
+    "epochs_run": 67,
+    "best_validation_loss": 0.32355618476867676,
+    "training_seconds": 4.200366583999994,
+    "count_loss_scale": 1.0
+  },
+  {
+    "k": 8,
+    "q": 4,
+    "task": "detect",
+    "multiplier": 5,
+    "seed": 17,
+    "initialization_seed": 17,
+    "initialization_attempts": 1,
+    "initialization": "calibrated",
+    "activation_calibration": [
+      {
+        "layer": 0,
+        "constant_neurons": 0,
+        "total_neurons": 56
+      },
+      {
+        "layer": 1,
+        "constant_neurons": 0,
+        "total_neurons": 28
+      },
+      {
+        "layer": 2,
+        "constant_neurons": 0,
+        "total_neurons": 112
+      },
+      {
+        "layer": 3,
+        "constant_neurons": 0,
+        "total_neurons": 56
+      },
+      {
+        "layer": 4,
+        "constant_neurons": 0,
+        "total_neurons": 32
+      },
+      {
+        "layer": 5,
+        "constant_neurons": 0,
+        "total_neurons": 32
+      },
+      {
+        "layer": 6,
+        "constant_neurons": 0,
+        "total_neurons": 16
+      },
+      {
+        "layer": 7,
+        "constant_neurons": 0,
+        "total_neurons": 16
+      },
+      {
+        "layer": 8,
+        "constant_neurons": 0,
+        "total_neurons": 8
+      },
+      {
+        "layer": 9,
+        "constant_neurons": 0,
+        "total_neurons": 8
+      },
+      {
+        "layer": 10,
+        "constant_neurons": 0,
+        "total_neurons": 4
+      },
+      {
+        "layer": 11,
+        "constant_neurons": 0,
+        "total_neurons": 4
+      },
+      {
+        "layer": 12,
+        "constant_neurons": 0,
+        "total_neurons": 2
+      },
+      {
+        "layer": 13,
+        "constant_neurons": 0,
+        "total_neurons": 2
+      },
+      {
+        "layer": 14,
+        "constant_neurons": 0,
+        "total_neurons": 1
+      },
+      {
+        "layer": 15,
+        "constant_neurons": 0,
+        "total_neurons": 1
+      }
+    ],
+    "initial_output_std": 0.7179834246635437,
+    "parameter_count": 4340,
+    "final_nonzero_count": 4340,
+    "hidden_widths": [
+      56,
+      28,
+      112,
+      56,
+      32,
+      32,
+      16,
+      16,
+      8,
+      8,
+      4,
+      4,
+      2,
+      2,
+      1,
+      1
+    ],
+    "best_epoch": 79,
+    "epochs_run": 80,
+    "best_validation_loss": 0.2312333881855011,
+    "training_seconds": 5.159404070999926,
+    "count_loss_scale": 1.0
+  },
+  {
+    "k": 8,
+    "q": 4,
+    "task": "detect",
+    "multiplier": 5,
+    "seed": 29,
+    "initialization_seed": 29,
+    "initialization_attempts": 1,
+    "initialization": "calibrated",
+    "activation_calibration": [
+      {
+        "layer": 0,
+        "constant_neurons": 0,
+        "total_neurons": 56
+      },
+      {
+        "layer": 1,
+        "constant_neurons": 0,
+        "total_neurons": 28
+      },
+      {
+        "layer": 2,
+        "constant_neurons": 0,
+        "total_neurons": 112
+      },
+      {
+        "layer": 3,
+        "constant_neurons": 0,
+        "total_neurons": 56
+      },
+      {
+        "layer": 4,
+        "constant_neurons": 0,
+        "total_neurons": 32
+      },
+      {
+        "layer": 5,
+        "constant_neurons": 0,
+        "total_neurons": 32
+      },
+      {
+        "layer": 6,
+        "constant_neurons": 0,
+        "total_neurons": 16
+      },
+      {
+        "layer": 7,
+        "constant_neurons": 0,
+        "total_neurons": 16
+      },
+      {
+        "layer": 8,
+        "constant_neurons": 0,
+        "total_neurons": 8
+      },
+      {
+        "layer": 9,
+        "constant_neurons": 0,
+        "total_neurons": 8
+      },
+      {
+        "layer": 10,
+        "constant_neurons": 0,
+        "total_neurons": 4
+      },
+      {
+        "layer": 11,
+        "constant_neurons": 0,
+        "total_neurons": 4
+      },
+      {
+        "layer": 12,
+        "constant_neurons": 0,
+        "total_neurons": 2
+      },
+      {
+        "layer": 13,
+        "constant_neurons": 0,
+        "total_neurons": 2
+      },
+      {
+        "layer": 14,
+        "constant_neurons": 0,
+        "total_neurons": 1
+      },
+      {
+        "layer": 15,
+        "constant_neurons": 0,
+        "total_neurons": 1
+      }
+    ],
+    "initial_output_std": 0.3235420882701874,
+    "parameter_count": 4340,
+    "final_nonzero_count": 4340,
+    "hidden_widths": [
+      56,
+      28,
+      112,
+      56,
+      32,
+      32,
+      16,
+      16,
+      8,
+      8,
+      4,
+      4,
+      2,
+      2,
+      1,
+      1
+    ],
+    "best_epoch": 80,
+    "epochs_run": 80,
+    "best_validation_loss": 0.2375851720571518,
+    "training_seconds": 4.955984596999997,
+    "count_loss_scale": 1.0
+  },
+  {
+    "k": 8,
+    "q": 4,
+    "task": "detect",
+    "multiplier": 5,
+    "seed": 43,
+    "initialization_seed": 43,
+    "initialization_attempts": 1,
+    "initialization": "calibrated",
+    "activation_calibration": [
+      {
+        "layer": 0,
+        "constant_neurons": 0,
+        "total_neurons": 56
+      },
+      {
+        "layer": 1,
+        "constant_neurons": 0,
+        "total_neurons": 28
+      },
+      {
+        "layer": 2,
+        "constant_neurons": 0,
+        "total_neurons": 112
+      },
+      {
+        "layer": 3,
+        "constant_neurons": 0,
+        "total_neurons": 56
+      },
+      {
+        "layer": 4,
+        "constant_neurons": 0,
+        "total_neurons": 32
+      },
+      {
+        "layer": 5,
+        "constant_neurons": 0,
+        "total_neurons": 32
+      },
+      {
+        "layer": 6,
+        "constant_neurons": 0,
+        "total_neurons": 16
+      },
+      {
+        "layer": 7,
+        "constant_neurons": 0,
+        "total_neurons": 16
+      },
+      {
+        "layer": 8,
+        "constant_neurons": 0,
+        "total_neurons": 8
+      },
+      {
+        "layer": 9,
+        "constant_neurons": 0,
+        "total_neurons": 8
+      },
+      {
+        "layer": 10,
+        "constant_neurons": 0,
+        "total_neurons": 4
+      },
+      {
+        "layer": 11,
+        "constant_neurons": 0,
+        "total_neurons": 4
+      },
+      {
+        "layer": 12,
+        "constant_neurons": 0,
+        "total_neurons": 2
+      },
+      {
+        "layer": 13,
+        "constant_neurons": 0,
+        "total_neurons": 2
+      },
+      {
+        "layer": 14,
+        "constant_neurons": 0,
+        "total_neurons": 1
+      },
+      {
+        "layer": 15,
+        "constant_neurons": 0,
+        "total_neurons": 1
+      }
+    ],
+    "initial_output_std": 0.8681264519691467,
+    "parameter_count": 4340,
+    "final_nonzero_count": 4340,
+    "hidden_widths": [
+      56,
+      28,
+      112,
+      56,
+      32,
+      32,
+      16,
+      16,
+      8,
+      8,
+      4,
+      4,
+      2,
+      2,
+      1,
+      1
+    ],
+    "best_epoch": 76,
+    "epochs_run": 80,
+    "best_validation_loss": 0.23401710391044617,
+    "training_seconds": 5.018939529999898,
+    "count_loss_scale": 1.0
+  },
+  {
+    "k": 8,
+    "q": 4,
+    "task": "count",
+    "multiplier": 1,
+    "seed": 17,
+    "initialization_seed": 17,
+    "initialization_attempts": 1,
+    "initialization": "calibrated",
+    "activation_calibration": [
+      {
+        "layer": 0,
+        "constant_neurons": 0,
+        "total_neurons": 56
+      },
+      {
+        "layer": 1,
+        "constant_neurons": 0,
+        "total_neurons": 28
+      },
+      {
+        "layer": 2,
+        "constant_neurons": 0,
+        "total_neurons": 112
+      },
+      {
+        "layer": 3,
+        "constant_neurons": 0,
+        "total_neurons": 56
+      }
+    ],
+    "initial_output_std": 0.21099668741226196,
+    "parameter_count": 616,
+    "final_nonzero_count": 616,
+    "hidden_widths": [
+      56,
+      28,
+      112,
+      56
+    ],
+    "best_epoch": 80,
+    "epochs_run": 80,
+    "best_validation_loss": 0.2865338921546936,
+    "training_seconds": 2.5579807229999005,
+    "count_loss_scale": 2.8572614192962646
+  },
+  {
+    "k": 8,
+    "q": 4,
+    "task": "count",
+    "multiplier": 1,
+    "seed": 29,
+    "initialization_seed": 29,
+    "initialization_attempts": 1,
+    "initialization": "calibrated",
+    "activation_calibration": [
+      {
+        "layer": 0,
+        "constant_neurons": 0,
+        "total_neurons": 56
+      },
+      {
+        "layer": 1,
+        "constant_neurons": 0,
+        "total_neurons": 28
+      },
+      {
+        "layer": 2,
+        "constant_neurons": 0,
+        "total_neurons": 112
+      },
+      {
+        "layer": 3,
+        "constant_neurons": 0,
+        "total_neurons": 56
+      }
+    ],
+    "initial_output_std": 0.16564461588859558,
+    "parameter_count": 616,
+    "final_nonzero_count": 616,
+    "hidden_widths": [
+      56,
+      28,
+      112,
+      56
+    ],
+    "best_epoch": 80,
+    "epochs_run": 80,
+    "best_validation_loss": 0.3239540457725525,
+    "training_seconds": 2.453351146999921,
+    "count_loss_scale": 2.8572614192962646
+  },
+  {
+    "k": 8,
+    "q": 4,
+    "task": "count",
+    "multiplier": 1,
+    "seed": 43,
+    "initialization_seed": 43,
+    "initialization_attempts": 1,
+    "initialization": "calibrated",
+    "activation_calibration": [
+      {
+        "layer": 0,
+        "constant_neurons": 0,
+        "total_neurons": 56
+      },
+      {
+        "layer": 1,
+        "constant_neurons": 0,
+        "total_neurons": 28
+      },
+      {
+        "layer": 2,
+        "constant_neurons": 0,
+        "total_neurons": 112
+      },
+      {
+        "layer": 3,
+        "constant_neurons": 0,
+        "total_neurons": 56
+      }
+    ],
+    "initial_output_std": 0.2422918677330017,
+    "parameter_count": 616,
+    "final_nonzero_count": 616,
+    "hidden_widths": [
+      56,
+      28,
+      112,
+      56
+    ],
+    "best_epoch": 80,
+    "epochs_run": 80,
+    "best_validation_loss": 0.3419402837753296,
+    "training_seconds": 2.412729453000111,
+    "count_loss_scale": 2.8572614192962646
+  },
+  {
+    "k": 8,
+    "q": 4,
+    "task": "count",
+    "multiplier": 5,
+    "seed": 17,
+    "initialization_seed": 17,
+    "initialization_attempts": 1,
+    "initialization": "calibrated",
+    "activation_calibration": [
+      {
+        "layer": 0,
+        "constant_neurons": 0,
+        "total_neurons": 56
+      },
+      {
+        "layer": 1,
+        "constant_neurons": 0,
+        "total_neurons": 28
+      },
+      {
+        "layer": 2,
+        "constant_neurons": 0,
+        "total_neurons": 112
+      },
+      {
+        "layer": 3,
+        "constant_neurons": 0,
+        "total_neurons": 56
+      }
+    ],
+    "initial_output_std": 0.36094486713409424,
+    "parameter_count": 3080,
+    "final_nonzero_count": 3080,
+    "hidden_widths": [
+      56,
+      28,
+      112,
+      56
+    ],
+    "best_epoch": 69,
+    "epochs_run": 80,
+    "best_validation_loss": 0.30660882592201233,
+    "training_seconds": 2.5142847669999355,
+    "count_loss_scale": 2.8572614192962646
+  },
+  {
+    "k": 8,
+    "q": 4,
+    "task": "count",
+    "multiplier": 5,
+    "seed": 29,
+    "initialization_seed": 29,
+    "initialization_attempts": 1,
+    "initialization": "calibrated",
+    "activation_calibration": [
+      {
+        "layer": 0,
+        "constant_neurons": 0,
+        "total_neurons": 56
+      },
+      {
+        "layer": 1,
+        "constant_neurons": 0,
+        "total_neurons": 28
+      },
+      {
+        "layer": 2,
+        "constant_neurons": 0,
+        "total_neurons": 112
+      },
+      {
+        "layer": 3,
+        "constant_neurons": 0,
+        "total_neurons": 56
+      }
+    ],
+    "initial_output_std": 0.30922016501426697,
+    "parameter_count": 3080,
+    "final_nonzero_count": 3080,
+    "hidden_widths": [
+      56,
+      28,
+      112,
+      56
+    ],
+    "best_epoch": 70,
+    "epochs_run": 80,
+    "best_validation_loss": 0.31061097979545593,
+    "training_seconds": 2.5269442149999577,
+    "count_loss_scale": 2.8572614192962646
+  },
+  {
+    "k": 8,
+    "q": 4,
+    "task": "count",
+    "multiplier": 5,
+    "seed": 43,
+    "initialization_seed": 43,
+    "initialization_attempts": 1,
+    "initialization": "calibrated",
+    "activation_calibration": [
+      {
+        "layer": 0,
+        "constant_neurons": 0,
+        "total_neurons": 56
+      },
+      {
+        "layer": 1,
+        "constant_neurons": 0,
+        "total_neurons": 28
+      },
+      {
+        "layer": 2,
+        "constant_neurons": 0,
+        "total_neurons": 112
+      },
+      {
+        "layer": 3,
+        "constant_neurons": 0,
+        "total_neurons": 56
+      }
+    ],
+    "initial_output_std": 0.36315223574638367,
+    "parameter_count": 3080,
+    "final_nonzero_count": 3080,
+    "hidden_widths": [
+      56,
+      28,
+      112,
+      56
+    ],
+    "best_epoch": 79,
+    "epochs_run": 80,
+    "best_validation_loss": 0.2870967984199524,
+    "training_seconds": 2.5992035330000363,
+    "count_loss_scale": 2.8572614192962646
+  },
+  {
+    "k": 10,
+    "q": 4,
+    "task": "detect",
+    "multiplier": 1,
+    "seed": 17,
+    "initialization_seed": 17,
+    "initialization_attempts": 1,
+    "initialization": "calibrated",
+    "activation_calibration": [
+      {
+        "layer": 0,
+        "constant_neurons": 0,
+        "total_neurons": 90
+      },
+      {
+        "layer": 1,
+        "constant_neurons": 0,
+        "total_neurons": 45
+      },
+      {
+        "layer": 2,
+        "constant_neurons": 0,
+        "total_neurons": 240
+      },
+      {
+        "layer": 3,
+        "constant_neurons": 0,
+        "total_neurons": 120
+      },
+      {
+        "layer": 4,
+        "constant_neurons": 4,
+        "total_neurons": 64
+      },
+      {
+        "layer": 5,
+        "constant_neurons": 4,
+        "total_neurons": 64
+      },
+      {
+        "layer": 6,
+        "constant_neurons": 2,
+        "total_neurons": 32
+      },
+      {
+        "layer": 7,
+        "constant_neurons": 2,
+        "total_neurons": 32
+      },
+      {
+        "layer": 8,
+        "constant_neurons": 1,
+        "total_neurons": 16
+      },
+      {
+        "layer": 9,
+        "constant_neurons": 1,
+        "total_neurons": 16
+      },
+      {
+        "layer": 10,
+        "constant_neurons": 0,
+        "total_neurons": 8
+      },
+      {
+        "layer": 11,
+        "constant_neurons": 0,
+        "total_neurons": 8
+      },
+      {
+        "layer": 12,
+        "constant_neurons": 0,
+        "total_neurons": 4
+      },
+      {
+        "layer": 13,
+        "constant_neurons": 0,
+        "total_neurons": 4
+      },
+      {
+        "layer": 14,
+        "constant_neurons": 0,
+        "total_neurons": 2
+      },
+      {
+        "layer": 15,
+        "constant_neurons": 0,
+        "total_neurons": 2
+      },
+      {
+        "layer": 16,
+        "constant_neurons": 0,
+        "total_neurons": 1
+      },
+      {
+        "layer": 17,
+        "constant_neurons": 0,
+        "total_neurons": 1
+      }
+    ],
+    "initial_output_std": 0.7411734461784363,
+    "parameter_count": 1738,
+    "final_nonzero_count": 1738,
+    "hidden_widths": [
+      90,
+      45,
+      240,
+      120,
+      64,
+      64,
+      32,
+      32,
+      16,
+      16,
+      8,
+      8,
+      4,
+      4,
+      2,
+      2,
+      1,
+      1
+    ],
+    "best_epoch": 52,
+    "epochs_run": 67,
+    "best_validation_loss": 0.3724377155303955,
+    "training_seconds": 5.486316778999935,
+    "count_loss_scale": 1.0
+  },
+  {
+    "k": 10,
+    "q": 4,
+    "task": "detect",
+    "multiplier": 1,
+    "seed": 29,
+    "initialization_seed": 29,
+    "initialization_attempts": 1,
+    "initialization": "calibrated",
+    "activation_calibration": [
+      {
+        "layer": 0,
+        "constant_neurons": 0,
+        "total_neurons": 90
+      },
+      {
+        "layer": 1,
+        "constant_neurons": 0,
+        "total_neurons": 45
+      },
+      {
+        "layer": 2,
+        "constant_neurons": 0,
+        "total_neurons": 240
+      },
+      {
+        "layer": 3,
+        "constant_neurons": 0,
+        "total_neurons": 120
+      },
+      {
+        "layer": 4,
+        "constant_neurons": 4,
+        "total_neurons": 64
+      },
+      {
+        "layer": 5,
+        "constant_neurons": 4,
+        "total_neurons": 64
+      },
+      {
+        "layer": 6,
+        "constant_neurons": 2,
+        "total_neurons": 32
+      },
+      {
+        "layer": 7,
+        "constant_neurons": 2,
+        "total_neurons": 32
+      },
+      {
+        "layer": 8,
+        "constant_neurons": 1,
+        "total_neurons": 16
+      },
+      {
+        "layer": 9,
+        "constant_neurons": 1,
+        "total_neurons": 16
+      },
+      {
+        "layer": 10,
+        "constant_neurons": 0,
+        "total_neurons": 8
+      },
+      {
+        "layer": 11,
+        "constant_neurons": 0,
+        "total_neurons": 8
+      },
+      {
+        "layer": 12,
+        "constant_neurons": 0,
+        "total_neurons": 4
+      },
+      {
+        "layer": 13,
+        "constant_neurons": 0,
+        "total_neurons": 4
+      },
+      {
+        "layer": 14,
+        "constant_neurons": 0,
+        "total_neurons": 2
+      },
+      {
+        "layer": 15,
+        "constant_neurons": 0,
+        "total_neurons": 2
+      },
+      {
+        "layer": 16,
+        "constant_neurons": 0,
+        "total_neurons": 1
+      },
+      {
+        "layer": 17,
+        "constant_neurons": 0,
+        "total_neurons": 1
+      }
+    ],
+    "initial_output_std": 0.8012049198150635,
+    "parameter_count": 1738,
+    "final_nonzero_count": 1738,
+    "hidden_widths": [
+      90,
+      45,
+      240,
+      120,
+      64,
+      64,
+      32,
+      32,
+      16,
+      16,
+      8,
+      8,
+      4,
+      4,
+      2,
+      2,
+      1,
+      1
+    ],
+    "best_epoch": 18,
+    "epochs_run": 33,
+    "best_validation_loss": 0.39027899503707886,
+    "training_seconds": 2.7454344760001277,
+    "count_loss_scale": 1.0
+  },
+  {
+    "k": 10,
+    "q": 4,
+    "task": "detect",
+    "multiplier": 1,
+    "seed": 43,
+    "initialization_seed": 43,
+    "initialization_attempts": 1,
+    "initialization": "calibrated",
+    "activation_calibration": [
+      {
+        "layer": 0,
+        "constant_neurons": 0,
+        "total_neurons": 90
+      },
+      {
+        "layer": 1,
+        "constant_neurons": 0,
+        "total_neurons": 45
+      },
+      {
+        "layer": 2,
+        "constant_neurons": 0,
+        "total_neurons": 240
+      },
+      {
+        "layer": 3,
+        "constant_neurons": 0,
+        "total_neurons": 120
+      },
+      {
+        "layer": 4,
+        "constant_neurons": 4,
+        "total_neurons": 64
+      },
+      {
+        "layer": 5,
+        "constant_neurons": 4,
+        "total_neurons": 64
+      },
+      {
+        "layer": 6,
+        "constant_neurons": 2,
+        "total_neurons": 32
+      },
+      {
+        "layer": 7,
+        "constant_neurons": 2,
+        "total_neurons": 32
+      },
+      {
+        "layer": 8,
+        "constant_neurons": 1,
+        "total_neurons": 16
+      },
+      {
+        "layer": 9,
+        "constant_neurons": 1,
+        "total_neurons": 16
+      },
+      {
+        "layer": 10,
+        "constant_neurons": 0,
+        "total_neurons": 8
+      },
+      {
+        "layer": 11,
+        "constant_neurons": 0,
+        "total_neurons": 8
+      },
+      {
+        "layer": 12,
+        "constant_neurons": 0,
+        "total_neurons": 4
+      },
+      {
+        "layer": 13,
+        "constant_neurons": 0,
+        "total_neurons": 4
+      },
+      {
+        "layer": 14,
+        "constant_neurons": 0,
+        "total_neurons": 2
+      },
+      {
+        "layer": 15,
+        "constant_neurons": 0,
+        "total_neurons": 2
+      },
+      {
+        "layer": 16,
+        "constant_neurons": 0,
+        "total_neurons": 1
+      },
+      {
+        "layer": 17,
+        "constant_neurons": 0,
+        "total_neurons": 1
+      }
+    ],
+    "initial_output_std": 0.563446044921875,
+    "parameter_count": 1738,
+    "final_nonzero_count": 1738,
+    "hidden_widths": [
+      90,
+      45,
+      240,
+      120,
+      64,
+      64,
+      32,
+      32,
+      16,
+      16,
+      8,
+      8,
+      4,
+      4,
+      2,
+      2,
+      1,
+      1
+    ],
+    "best_epoch": 77,
+    "epochs_run": 80,
+    "best_validation_loss": 0.41612645983695984,
+    "training_seconds": 6.464190444999986,
+    "count_loss_scale": 1.0
+  },
+  {
+    "k": 10,
+    "q": 4,
+    "task": "detect",
+    "multiplier": 5,
+    "seed": 17,
+    "initialization_seed": 17,
+    "initialization_attempts": 1,
+    "initialization": "calibrated",
+    "activation_calibration": [
+      {
+        "layer": 0,
+        "constant_neurons": 0,
+        "total_neurons": 90
+      },
+      {
+        "layer": 1,
+        "constant_neurons": 0,
+        "total_neurons": 45
+      },
+      {
+        "layer": 2,
+        "constant_neurons": 0,
+        "total_neurons": 240
+      },
+      {
+        "layer": 3,
+        "constant_neurons": 0,
+        "total_neurons": 120
+      },
+      {
+        "layer": 4,
+        "constant_neurons": 0,
+        "total_neurons": 64
+      },
+      {
+        "layer": 5,
+        "constant_neurons": 0,
+        "total_neurons": 64
+      },
+      {
+        "layer": 6,
+        "constant_neurons": 0,
+        "total_neurons": 32
+      },
+      {
+        "layer": 7,
+        "constant_neurons": 0,
+        "total_neurons": 32
+      },
+      {
+        "layer": 8,
+        "constant_neurons": 0,
+        "total_neurons": 16
+      },
+      {
+        "layer": 9,
+        "constant_neurons": 0,
+        "total_neurons": 16
+      },
+      {
+        "layer": 10,
+        "constant_neurons": 0,
+        "total_neurons": 8
+      },
+      {
+        "layer": 11,
+        "constant_neurons": 0,
+        "total_neurons": 8
+      },
+      {
+        "layer": 12,
+        "constant_neurons": 0,
+        "total_neurons": 4
+      },
+      {
+        "layer": 13,
+        "constant_neurons": 0,
+        "total_neurons": 4
+      },
+      {
+        "layer": 14,
+        "constant_neurons": 0,
+        "total_neurons": 2
+      },
+      {
+        "layer": 15,
+        "constant_neurons": 0,
+        "total_neurons": 2
+      },
+      {
+        "layer": 16,
+        "constant_neurons": 0,
+        "total_neurons": 1
+      },
+      {
+        "layer": 17,
+        "constant_neurons": 0,
+        "total_neurons": 1
+      }
+    ],
+    "initial_output_std": 0.7490385174751282,
+    "parameter_count": 8690,
+    "final_nonzero_count": 8690,
+    "hidden_widths": [
+      90,
+      45,
+      240,
+      120,
+      64,
+      64,
+      32,
+      32,
+      16,
+      16,
+      8,
+      8,
+      4,
+      4,
+      2,
+      2,
+      1,
+      1
+    ],
+    "best_epoch": 51,
+    "epochs_run": 66,
+    "best_validation_loss": 0.257027804851532,
+    "training_seconds": 5.469066726999927,
+    "count_loss_scale": 1.0
+  },
+  {
+    "k": 10,
+    "q": 4,
+    "task": "detect",
+    "multiplier": 5,
+    "seed": 29,
+    "initialization_seed": 29,
+    "initialization_attempts": 1,
+    "initialization": "calibrated",
+    "activation_calibration": [
+      {
+        "layer": 0,
+        "constant_neurons": 0,
+        "total_neurons": 90
+      },
+      {
+        "layer": 1,
+        "constant_neurons": 0,
+        "total_neurons": 45
+      },
+      {
+        "layer": 2,
+        "constant_neurons": 0,
+        "total_neurons": 240
+      },
+      {
+        "layer": 3,
+        "constant_neurons": 0,
+        "total_neurons": 120
+      },
+      {
+        "layer": 4,
+        "constant_neurons": 0,
+        "total_neurons": 64
+      },
+      {
+        "layer": 5,
+        "constant_neurons": 0,
+        "total_neurons": 64
+      },
+      {
+        "layer": 6,
+        "constant_neurons": 0,
+        "total_neurons": 32
+      },
+      {
+        "layer": 7,
+        "constant_neurons": 0,
+        "total_neurons": 32
+      },
+      {
+        "layer": 8,
+        "constant_neurons": 0,
+        "total_neurons": 16
+      },
+      {
+        "layer": 9,
+        "constant_neurons": 0,
+        "total_neurons": 16
+      },
+      {
+        "layer": 10,
+        "constant_neurons": 0,
+        "total_neurons": 8
+      },
+      {
+        "layer": 11,
+        "constant_neurons": 0,
+        "total_neurons": 8
+      },
+      {
+        "layer": 12,
+        "constant_neurons": 0,
+        "total_neurons": 4
+      },
+      {
+        "layer": 13,
+        "constant_neurons": 0,
+        "total_neurons": 4
+      },
+      {
+        "layer": 14,
+        "constant_neurons": 0,
+        "total_neurons": 2
+      },
+      {
+        "layer": 15,
+        "constant_neurons": 0,
+        "total_neurons": 2
+      },
+      {
+        "layer": 16,
+        "constant_neurons": 0,
+        "total_neurons": 1
+      },
+      {
+        "layer": 17,
+        "constant_neurons": 0,
+        "total_neurons": 1
+      }
+    ],
+    "initial_output_std": 0.6722784638404846,
+    "parameter_count": 8690,
+    "final_nonzero_count": 8690,
+    "hidden_widths": [
+      90,
+      45,
+      240,
+      120,
+      64,
+      64,
+      32,
+      32,
+      16,
+      16,
+      8,
+      8,
+      4,
+      4,
+      2,
+      2,
+      1,
+      1
+    ],
+    "best_epoch": 74,
+    "epochs_run": 80,
+    "best_validation_loss": 0.23829475045204163,
+    "training_seconds": 6.739115360000142,
+    "count_loss_scale": 1.0
+  },
+  {
+    "k": 10,
+    "q": 4,
+    "task": "detect",
+    "multiplier": 5,
+    "seed": 43,
+    "initialization_seed": 43,
+    "initialization_attempts": 1,
+    "initialization": "calibrated",
+    "activation_calibration": [
+      {
+        "layer": 0,
+        "constant_neurons": 0,
+        "total_neurons": 90
+      },
+      {
+        "layer": 1,
+        "constant_neurons": 0,
+        "total_neurons": 45
+      },
+      {
+        "layer": 2,
+        "constant_neurons": 0,
+        "total_neurons": 240
+      },
+      {
+        "layer": 3,
+        "constant_neurons": 0,
+        "total_neurons": 120
+      },
+      {
+        "layer": 4,
+        "constant_neurons": 0,
+        "total_neurons": 64
+      },
+      {
+        "layer": 5,
+        "constant_neurons": 0,
+        "total_neurons": 64
+      },
+      {
+        "layer": 6,
+        "constant_neurons": 0,
+        "total_neurons": 32
+      },
+      {
+        "layer": 7,
+        "constant_neurons": 0,
+        "total_neurons": 32
+      },
+      {
+        "layer": 8,
+        "constant_neurons": 0,
+        "total_neurons": 16
+      },
+      {
+        "layer": 9,
+        "constant_neurons": 0,
+        "total_neurons": 16
+      },
+      {
+        "layer": 10,
+        "constant_neurons": 0,
+        "total_neurons": 8
+      },
+      {
+        "layer": 11,
+        "constant_neurons": 0,
+        "total_neurons": 8
+      },
+      {
+        "layer": 12,
+        "constant_neurons": 0,
+        "total_neurons": 4
+      },
+      {
+        "layer": 13,
+        "constant_neurons": 0,
+        "total_neurons": 4
+      },
+      {
+        "layer": 14,
+        "constant_neurons": 0,
+        "total_neurons": 2
+      },
+      {
+        "layer": 15,
+        "constant_neurons": 0,
+        "total_neurons": 2
+      },
+      {
+        "layer": 16,
+        "constant_neurons": 0,
+        "total_neurons": 1
+      },
+      {
+        "layer": 17,
+        "constant_neurons": 0,
+        "total_neurons": 1
+      }
+    ],
+    "initial_output_std": 0.9349080324172974,
+    "parameter_count": 8690,
+    "final_nonzero_count": 8690,
+    "hidden_widths": [
+      90,
+      45,
+      240,
+      120,
+      64,
+      64,
+      32,
+      32,
+      16,
+      16,
+      8,
+      8,
+      4,
+      4,
+      2,
+      2,
+      1,
+      1
+    ],
+    "best_epoch": 80,
+    "epochs_run": 80,
+    "best_validation_loss": 0.2475067377090454,
+    "training_seconds": 6.9264590929999486,
+    "count_loss_scale": 1.0
+  },
+  {
+    "k": 10,
+    "q": 4,
+    "task": "count",
+    "multiplier": 1,
+    "seed": 17,
+    "initialization_seed": 17,
+    "initialization_attempts": 1,
+    "initialization": "calibrated",
+    "activation_calibration": [
+      {
+        "layer": 0,
+        "constant_neurons": 0,
+        "total_neurons": 90
+      },
+      {
+        "layer": 1,
+        "constant_neurons": 0,
+        "total_neurons": 45
+      },
+      {
+        "layer": 2,
+        "constant_neurons": 0,
+        "total_neurons": 240
+      },
+      {
+        "layer": 3,
+        "constant_neurons": 0,
+        "total_neurons": 120
+      }
+    ],
+    "initial_output_std": 0.1453000158071518,
+    "parameter_count": 1230,
+    "final_nonzero_count": 1230,
+    "hidden_widths": [
+      90,
+      45,
+      240,
+      120
+    ],
+    "best_epoch": 80,
+    "epochs_run": 80,
+    "best_validation_loss": 0.4448064863681793,
+    "training_seconds": 3.4180581240000265,
+    "count_loss_scale": 2.8622450828552246
+  },
+  {
+    "k": 10,
+    "q": 4,
+    "task": "count",
+    "multiplier": 1,
+    "seed": 29,
+    "initialization_seed": 29,
+    "initialization_attempts": 1,
+    "initialization": "calibrated",
+    "activation_calibration": [
+      {
+        "layer": 0,
+        "constant_neurons": 0,
+        "total_neurons": 90
+      },
+      {
+        "layer": 1,
+        "constant_neurons": 0,
+        "total_neurons": 45
+      },
+      {
+        "layer": 2,
+        "constant_neurons": 0,
+        "total_neurons": 240
+      },
+      {
+        "layer": 3,
+        "constant_neurons": 0,
+        "total_neurons": 120
+      }
+    ],
+    "initial_output_std": 0.14100708067417145,
+    "parameter_count": 1230,
+    "final_nonzero_count": 1230,
+    "hidden_widths": [
+      90,
+      45,
+      240,
+      120
+    ],
+    "best_epoch": 79,
+    "epochs_run": 80,
+    "best_validation_loss": 0.4784027934074402,
+    "training_seconds": 3.541046409000046,
+    "count_loss_scale": 2.8622450828552246
+  },
+  {
+    "k": 10,
+    "q": 4,
+    "task": "count",
+    "multiplier": 1,
+    "seed": 43,
+    "initialization_seed": 43,
+    "initialization_attempts": 1,
+    "initialization": "calibrated",
+    "activation_calibration": [
+      {
+        "layer": 0,
+        "constant_neurons": 0,
+        "total_neurons": 90
+      },
+      {
+        "layer": 1,
+        "constant_neurons": 0,
+        "total_neurons": 45
+      },
+      {
+        "layer": 2,
+        "constant_neurons": 0,
+        "total_neurons": 240
+      },
+      {
+        "layer": 3,
+        "constant_neurons": 0,
+        "total_neurons": 120
+      }
+    ],
+    "initial_output_std": 0.16815315186977386,
+    "parameter_count": 1230,
+    "final_nonzero_count": 1230,
+    "hidden_widths": [
+      90,
+      45,
+      240,
+      120
+    ],
+    "best_epoch": 80,
+    "epochs_run": 80,
+    "best_validation_loss": 0.419727623462677,
+    "training_seconds": 5.168676126000037,
+    "count_loss_scale": 2.8622450828552246
+  },
+  {
+    "k": 10,
+    "q": 4,
+    "task": "count",
+    "multiplier": 5,
+    "seed": 17,
+    "initialization_seed": 17,
+    "initialization_attempts": 1,
+    "initialization": "calibrated",
+    "activation_calibration": [
+      {
+        "layer": 0,
+        "constant_neurons": 0,
+        "total_neurons": 90
+      },
+      {
+        "layer": 1,
+        "constant_neurons": 0,
+        "total_neurons": 45
+      },
+      {
+        "layer": 2,
+        "constant_neurons": 0,
+        "total_neurons": 240
+      },
+      {
+        "layer": 3,
+        "constant_neurons": 0,
+        "total_neurons": 120
+      }
+    ],
+    "initial_output_std": 0.1962212175130844,
+    "parameter_count": 6150,
+    "final_nonzero_count": 6150,
+    "hidden_widths": [
+      90,
+      45,
+      240,
+      120
+    ],
+    "best_epoch": 40,
+    "epochs_run": 55,
+    "best_validation_loss": 0.36075013875961304,
+    "training_seconds": 2.749139201999924,
+    "count_loss_scale": 2.8622450828552246
+  },
+  {
+    "k": 10,
+    "q": 4,
+    "task": "count",
+    "multiplier": 5,
+    "seed": 29,
+    "initialization_seed": 29,
+    "initialization_attempts": 1,
+    "initialization": "calibrated",
+    "activation_calibration": [
+      {
+        "layer": 0,
+        "constant_neurons": 0,
+        "total_neurons": 90
+      },
+      {
+        "layer": 1,
+        "constant_neurons": 0,
+        "total_neurons": 45
+      },
+      {
+        "layer": 2,
+        "constant_neurons": 0,
+        "total_neurons": 240
+      },
+      {
+        "layer": 3,
+        "constant_neurons": 0,
+        "total_neurons": 120
+      }
+    ],
+    "initial_output_std": 0.2909660041332245,
+    "parameter_count": 6150,
+    "final_nonzero_count": 6150,
+    "hidden_widths": [
+      90,
+      45,
+      240,
+      120
+    ],
+    "best_epoch": 39,
+    "epochs_run": 54,
+    "best_validation_loss": 0.4067706763744354,
+    "training_seconds": 2.690367680999998,
+    "count_loss_scale": 2.8622450828552246
+  },
+  {
+    "k": 10,
+    "q": 4,
+    "task": "count",
+    "multiplier": 5,
+    "seed": 43,
+    "initialization_seed": 43,
+    "initialization_attempts": 1,
+    "initialization": "calibrated",
+    "activation_calibration": [
+      {
+        "layer": 0,
+        "constant_neurons": 0,
+        "total_neurons": 90
+      },
+      {
+        "layer": 1,
+        "constant_neurons": 0,
+        "total_neurons": 45
+      },
+      {
+        "layer": 2,
+        "constant_neurons": 0,
+        "total_neurons": 240
+      },
+      {
+        "layer": 3,
+        "constant_neurons": 0,
+        "total_neurons": 120
+      }
+    ],
+    "initial_output_std": 0.26499104499816895,
+    "parameter_count": 6150,
+    "final_nonzero_count": 6150,
+    "hidden_widths": [
+      90,
+      45,
+      240,
+      120
+    ],
+    "best_epoch": 45,
+    "epochs_run": 60,
+    "best_validation_loss": 0.4177553653717041,
+    "training_seconds": 3.2274955670000054,
+    "count_loss_scale": 2.8622450828552246
+  },
+  {
+    "k": 12,
+    "q": 4,
+    "task": "detect",
+    "multiplier": 1,
+    "seed": 17,
+    "initialization_seed": 17,
+    "initialization_attempts": 1,
+    "initialization": "calibrated",
+    "activation_calibration": [
+      {
+        "layer": 0,
+        "constant_neurons": 0,
+        "total_neurons": 132
+      },
+      {
+        "layer": 1,
+        "constant_neurons": 0,
+        "total_neurons": 66
+      },
+      {
+        "layer": 2,
+        "constant_neurons": 0,
+        "total_neurons": 440
+      },
+      {
+        "layer": 3,
+        "constant_neurons": 0,
+        "total_neurons": 220
+      },
+      {
+        "layer": 4,
+        "constant_neurons": 18,
+        "total_neurons": 128
+      },
+      {
+        "layer": 5,
+        "constant_neurons": 18,
+        "total_neurons": 128
+      },
+      {
+        "layer": 6,
+        "constant_neurons": 9,
+        "total_neurons": 64
+      },
+      {
+        "layer": 7,
+        "constant_neurons": 9,
+        "total_neurons": 64
+      },
+      {
+        "layer": 8,
+        "constant_neurons": 4,
+        "total_neurons": 32
+      },
+      {
+        "layer": 9,
+        "constant_neurons": 4,
+        "total_neurons": 32
+      },
+      {
+        "layer": 10,
+        "constant_neurons": 2,
+        "total_neurons": 16
+      },
+      {
+        "layer": 11,
+        "constant_neurons": 2,
+        "total_neurons": 16
+      },
+      {
+        "layer": 12,
+        "constant_neurons": 1,
+        "total_neurons": 8
+      },
+      {
+        "layer": 13,
+        "constant_neurons": 1,
+        "total_neurons": 8
+      },
+      {
+        "layer": 14,
+        "constant_neurons": 0,
+        "total_neurons": 4
+      },
+      {
+        "layer": 15,
+        "constant_neurons": 0,
+        "total_neurons": 4
+      },
+      {
+        "layer": 16,
+        "constant_neurons": 0,
+        "total_neurons": 2
+      },
+      {
+        "layer": 17,
+        "constant_neurons": 0,
+        "total_neurons": 2
+      },
+      {
+        "layer": 18,
+        "constant_neurons": 0,
+        "total_neurons": 1
+      },
+      {
+        "layer": 19,
+        "constant_neurons": 0,
+        "total_neurons": 1
+      }
+    ],
+    "initial_output_std": 0.6560781598091125,
+    "parameter_count": 3176,
+    "final_nonzero_count": 3176,
+    "hidden_widths": [
+      132,
+      66,
+      440,
+      220,
+      128,
+      128,
+      64,
+      64,
+      32,
+      32,
+      16,
+      16,
+      8,
+      8,
+      4,
+      4,
+      2,
+      2,
+      1,
+      1
+    ],
+    "best_epoch": 76,
+    "epochs_run": 80,
+    "best_validation_loss": 0.3783206641674042,
+    "training_seconds": 10.764343599000085,
+    "count_loss_scale": 1.0
+  },
+  {
+    "k": 12,
+    "q": 4,
+    "task": "detect",
+    "multiplier": 1,
+    "seed": 29,
+    "initialization_seed": 29,
+    "initialization_attempts": 1,
+    "initialization": "calibrated",
+    "activation_calibration": [
+      {
+        "layer": 0,
+        "constant_neurons": 0,
+        "total_neurons": 132
+      },
+      {
+        "layer": 1,
+        "constant_neurons": 0,
+        "total_neurons": 66
+      },
+      {
+        "layer": 2,
+        "constant_neurons": 0,
+        "total_neurons": 440
+      },
+      {
+        "layer": 3,
+        "constant_neurons": 0,
+        "total_neurons": 220
+      },
+      {
+        "layer": 4,
+        "constant_neurons": 18,
+        "total_neurons": 128
+      },
+      {
+        "layer": 5,
+        "constant_neurons": 18,
+        "total_neurons": 128
+      },
+      {
+        "layer": 6,
+        "constant_neurons": 9,
+        "total_neurons": 64
+      },
+      {
+        "layer": 7,
+        "constant_neurons": 9,
+        "total_neurons": 64
+      },
+      {
+        "layer": 8,
+        "constant_neurons": 4,
+        "total_neurons": 32
+      },
+      {
+        "layer": 9,
+        "constant_neurons": 4,
+        "total_neurons": 32
+      },
+      {
+        "layer": 10,
+        "constant_neurons": 2,
+        "total_neurons": 16
+      },
+      {
+        "layer": 11,
+        "constant_neurons": 2,
+        "total_neurons": 16
+      },
+      {
+        "layer": 12,
+        "constant_neurons": 1,
+        "total_neurons": 8
+      },
+      {
+        "layer": 13,
+        "constant_neurons": 1,
+        "total_neurons": 8
+      },
+      {
+        "layer": 14,
+        "constant_neurons": 0,
+        "total_neurons": 4
+      },
+      {
+        "layer": 15,
+        "constant_neurons": 0,
+        "total_neurons": 4
+      },
+      {
+        "layer": 16,
+        "constant_neurons": 0,
+        "total_neurons": 2
+      },
+      {
+        "layer": 17,
+        "constant_neurons": 0,
+        "total_neurons": 2
+      },
+      {
+        "layer": 18,
+        "constant_neurons": 0,
+        "total_neurons": 1
+      },
+      {
+        "layer": 19,
+        "constant_neurons": 0,
+        "total_neurons": 1
+      }
+    ],
+    "initial_output_std": 0.6070318818092346,
+    "parameter_count": 3176,
+    "final_nonzero_count": 3176,
+    "hidden_widths": [
+      132,
+      66,
+      440,
+      220,
+      128,
+      128,
+      64,
+      64,
+      32,
+      32,
+      16,
+      16,
+      8,
+      8,
+      4,
+      4,
+      2,
+      2,
+      1,
+      1
+    ],
+    "best_epoch": 29,
+    "epochs_run": 44,
+    "best_validation_loss": 0.323242723941803,
+    "training_seconds": 5.5188596280002,
+    "count_loss_scale": 1.0
+  },
+  {
+    "k": 12,
+    "q": 4,
+    "task": "detect",
+    "multiplier": 1,
+    "seed": 43,
+    "initialization_seed": 43,
+    "initialization_attempts": 1,
+    "initialization": "calibrated",
+    "activation_calibration": [
+      {
+        "layer": 0,
+        "constant_neurons": 0,
+        "total_neurons": 132
+      },
+      {
+        "layer": 1,
+        "constant_neurons": 0,
+        "total_neurons": 66
+      },
+      {
+        "layer": 2,
+        "constant_neurons": 0,
+        "total_neurons": 440
+      },
+      {
+        "layer": 3,
+        "constant_neurons": 0,
+        "total_neurons": 220
+      },
+      {
+        "layer": 4,
+        "constant_neurons": 18,
+        "total_neurons": 128
+      },
+      {
+        "layer": 5,
+        "constant_neurons": 18,
+        "total_neurons": 128
+      },
+      {
+        "layer": 6,
+        "constant_neurons": 9,
+        "total_neurons": 64
+      },
+      {
+        "layer": 7,
+        "constant_neurons": 9,
+        "total_neurons": 64
+      },
+      {
+        "layer": 8,
+        "constant_neurons": 4,
+        "total_neurons": 32
+      },
+      {
+        "layer": 9,
+        "constant_neurons": 4,
+        "total_neurons": 32
+      },
+      {
+        "layer": 10,
+        "constant_neurons": 2,
+        "total_neurons": 16
+      },
+      {
+        "layer": 11,
+        "constant_neurons": 2,
+        "total_neurons": 16
+      },
+      {
+        "layer": 12,
+        "constant_neurons": 1,
+        "total_neurons": 8
+      },
+      {
+        "layer": 13,
+        "constant_neurons": 1,
+        "total_neurons": 8
+      },
+      {
+        "layer": 14,
+        "constant_neurons": 0,
+        "total_neurons": 4
+      },
+      {
+        "layer": 15,
+        "constant_neurons": 0,
+        "total_neurons": 4
+      },
+      {
+        "layer": 16,
+        "constant_neurons": 0,
+        "total_neurons": 2
+      },
+      {
+        "layer": 17,
+        "constant_neurons": 0,
+        "total_neurons": 2
+      },
+      {
+        "layer": 18,
+        "constant_neurons": 0,
+        "total_neurons": 1
+      },
+      {
+        "layer": 19,
+        "constant_neurons": 0,
+        "total_neurons": 1
+      }
+    ],
+    "initial_output_std": 0.5036349296569824,
+    "parameter_count": 3176,
+    "final_nonzero_count": 3176,
+    "hidden_widths": [
+      132,
+      66,
+      440,
+      220,
+      128,
+      128,
+      64,
+      64,
+      32,
+      32,
+      16,
+      16,
+      8,
+      8,
+      4,
+      4,
+      2,
+      2,
+      1,
+      1
+    ],
+    "best_epoch": 66,
+    "epochs_run": 80,
+    "best_validation_loss": 0.42727166414260864,
+    "training_seconds": 11.116750030000048,
+    "count_loss_scale": 1.0
+  },
+  {
+    "k": 12,
+    "q": 4,
+    "task": "detect",
+    "multiplier": 5,
+    "seed": 17,
+    "initialization_seed": 17,
+    "initialization_attempts": 1,
+    "initialization": "calibrated",
+    "activation_calibration": [
+      {
+        "layer": 0,
+        "constant_neurons": 0,
+        "total_neurons": 132
+      },
+      {
+        "layer": 1,
+        "constant_neurons": 0,
+        "total_neurons": 66
+      },
+      {
+        "layer": 2,
+        "constant_neurons": 0,
+        "total_neurons": 440
+      },
+      {
+        "layer": 3,
+        "constant_neurons": 0,
+        "total_neurons": 220
+      },
+      {
+        "layer": 4,
+        "constant_neurons": 0,
+        "total_neurons": 128
+      },
+      {
+        "layer": 5,
+        "constant_neurons": 0,
+        "total_neurons": 128
+      },
+      {
+        "layer": 6,
+        "constant_neurons": 0,
+        "total_neurons": 64
+      },
+      {
+        "layer": 7,
+        "constant_neurons": 0,
+        "total_neurons": 64
+      },
+      {
+        "layer": 8,
+        "constant_neurons": 0,
+        "total_neurons": 32
+      },
+      {
+        "layer": 9,
+        "constant_neurons": 0,
+        "total_neurons": 32
+      },
+      {
+        "layer": 10,
+        "constant_neurons": 0,
+        "total_neurons": 16
+      },
+      {
+        "layer": 11,
+        "constant_neurons": 0,
+        "total_neurons": 16
+      },
+      {
+        "layer": 12,
+        "constant_neurons": 0,
+        "total_neurons": 8
+      },
+      {
+        "layer": 13,
+        "constant_neurons": 0,
+        "total_neurons": 8
+      },
+      {
+        "layer": 14,
+        "constant_neurons": 0,
+        "total_neurons": 4
+      },
+      {
+        "layer": 15,
+        "constant_neurons": 0,
+        "total_neurons": 4
+      },
+      {
+        "layer": 16,
+        "constant_neurons": 0,
+        "total_neurons": 2
+      },
+      {
+        "layer": 17,
+        "constant_neurons": 0,
+        "total_neurons": 2
+      },
+      {
+        "layer": 18,
+        "constant_neurons": 0,
+        "total_neurons": 1
+      },
+      {
+        "layer": 19,
+        "constant_neurons": 0,
+        "total_neurons": 1
+      }
+    ],
+    "initial_output_std": 0.6851552128791809,
+    "parameter_count": 15880,
+    "final_nonzero_count": 15880,
+    "hidden_widths": [
+      132,
+      66,
+      440,
+      220,
+      128,
+      128,
+      64,
+      64,
+      32,
+      32,
+      16,
+      16,
+      8,
+      8,
+      4,
+      4,
+      2,
+      2,
+      1,
+      1
+    ],
+    "best_epoch": 60,
+    "epochs_run": 75,
+    "best_validation_loss": 0.24957534670829773,
+    "training_seconds": 12.735175401000106,
+    "count_loss_scale": 1.0
+  },
+  {
+    "k": 12,
+    "q": 4,
+    "task": "detect",
+    "multiplier": 5,
+    "seed": 29,
+    "initialization_seed": 29,
+    "initialization_attempts": 1,
+    "initialization": "calibrated",
+    "activation_calibration": [
+      {
+        "layer": 0,
+        "constant_neurons": 0,
+        "total_neurons": 132
+      },
+      {
+        "layer": 1,
+        "constant_neurons": 0,
+        "total_neurons": 66
+      },
+      {
+        "layer": 2,
+        "constant_neurons": 0,
+        "total_neurons": 440
+      },
+      {
+        "layer": 3,
+        "constant_neurons": 0,
+        "total_neurons": 220
+      },
+      {
+        "layer": 4,
+        "constant_neurons": 0,
+        "total_neurons": 128
+      },
+      {
+        "layer": 5,
+        "constant_neurons": 0,
+        "total_neurons": 128
+      },
+      {
+        "layer": 6,
+        "constant_neurons": 0,
+        "total_neurons": 64
+      },
+      {
+        "layer": 7,
+        "constant_neurons": 0,
+        "total_neurons": 64
+      },
+      {
+        "layer": 8,
+        "constant_neurons": 0,
+        "total_neurons": 32
+      },
+      {
+        "layer": 9,
+        "constant_neurons": 0,
+        "total_neurons": 32
+      },
+      {
+        "layer": 10,
+        "constant_neurons": 0,
+        "total_neurons": 16
+      },
+      {
+        "layer": 11,
+        "constant_neurons": 0,
+        "total_neurons": 16
+      },
+      {
+        "layer": 12,
+        "constant_neurons": 0,
+        "total_neurons": 8
+      },
+      {
+        "layer": 13,
+        "constant_neurons": 0,
+        "total_neurons": 8
+      },
+      {
+        "layer": 14,
+        "constant_neurons": 0,
+        "total_neurons": 4
+      },
+      {
+        "layer": 15,
+        "constant_neurons": 0,
+        "total_neurons": 4
+      },
+      {
+        "layer": 16,
+        "constant_neurons": 0,
+        "total_neurons": 2
+      },
+      {
+        "layer": 17,
+        "constant_neurons": 0,
+        "total_neurons": 2
+      },
+      {
+        "layer": 18,
+        "constant_neurons": 0,
+        "total_neurons": 1
+      },
+      {
+        "layer": 19,
+        "constant_neurons": 0,
+        "total_neurons": 1
+      }
+    ],
+    "initial_output_std": 0.7249664068222046,
+    "parameter_count": 15880,
+    "final_nonzero_count": 15880,
+    "hidden_widths": [
+      132,
+      66,
+      440,
+      220,
+      128,
+      128,
+      64,
+      64,
+      32,
+      32,
+      16,
+      16,
+      8,
+      8,
+      4,
+      4,
+      2,
+      2,
+      1,
+      1
+    ],
+    "best_epoch": 78,
+    "epochs_run": 80,
+    "best_validation_loss": 0.2515804171562195,
+    "training_seconds": 10.950679405999836,
+    "count_loss_scale": 1.0
+  },
+  {
+    "k": 12,
+    "q": 4,
+    "task": "detect",
+    "multiplier": 5,
+    "seed": 43,
+    "initialization_seed": 43,
+    "initialization_attempts": 1,
+    "initialization": "calibrated",
+    "activation_calibration": [
+      {
+        "layer": 0,
+        "constant_neurons": 0,
+        "total_neurons": 132
+      },
+      {
+        "layer": 1,
+        "constant_neurons": 0,
+        "total_neurons": 66
+      },
+      {
+        "layer": 2,
+        "constant_neurons": 0,
+        "total_neurons": 440
+      },
+      {
+        "layer": 3,
+        "constant_neurons": 0,
+        "total_neurons": 220
+      },
+      {
+        "layer": 4,
+        "constant_neurons": 0,
+        "total_neurons": 128
+      },
+      {
+        "layer": 5,
+        "constant_neurons": 0,
+        "total_neurons": 128
+      },
+      {
+        "layer": 6,
+        "constant_neurons": 0,
+        "total_neurons": 64
+      },
+      {
+        "layer": 7,
+        "constant_neurons": 0,
+        "total_neurons": 64
+      },
+      {
+        "layer": 8,
+        "constant_neurons": 0,
+        "total_neurons": 32
+      },
+      {
+        "layer": 9,
+        "constant_neurons": 0,
+        "total_neurons": 32
+      },
+      {
+        "layer": 10,
+        "constant_neurons": 0,
+        "total_neurons": 16
+      },
+      {
+        "layer": 11,
+        "constant_neurons": 0,
+        "total_neurons": 16
+      },
+      {
+        "layer": 12,
+        "constant_neurons": 0,
+        "total_neurons": 8
+      },
+      {
+        "layer": 13,
+        "constant_neurons": 0,
+        "total_neurons": 8
+      },
+      {
+        "layer": 14,
+        "constant_neurons": 0,
+        "total_neurons": 4
+      },
+      {
+        "layer": 15,
+        "constant_neurons": 0,
+        "total_neurons": 4
+      },
+      {
+        "layer": 16,
+        "constant_neurons": 0,
+        "total_neurons": 2
+      },
+      {
+        "layer": 17,
+        "constant_neurons": 0,
+        "total_neurons": 2
+      },
+      {
+        "layer": 18,
+        "constant_neurons": 0,
+        "total_neurons": 1
+      },
+      {
+        "layer": 19,
+        "constant_neurons": 0,
+        "total_neurons": 1
+      }
+    ],
+    "initial_output_std": 0.32906070351600647,
+    "parameter_count": 15880,
+    "final_nonzero_count": 15880,
+    "hidden_widths": [
+      132,
+      66,
+      440,
+      220,
+      128,
+      128,
+      64,
+      64,
+      32,
+      32,
+      16,
+      16,
+      8,
+      8,
+      4,
+      4,
+      2,
+      2,
+      1,
+      1
+    ],
+    "best_epoch": 80,
+    "epochs_run": 80,
+    "best_validation_loss": 0.21481959521770477,
+    "training_seconds": 11.900530138000022,
+    "count_loss_scale": 1.0
+  },
+  {
+    "k": 12,
+    "q": 4,
+    "task": "count",
+    "multiplier": 1,
+    "seed": 17,
+    "initialization_seed": 17,
+    "initialization_attempts": 1,
+    "initialization": "calibrated",
+    "activation_calibration": [
+      {
+        "layer": 0,
+        "constant_neurons": 0,
+        "total_neurons": 132
+      },
+      {
+        "layer": 1,
+        "constant_neurons": 0,
+        "total_neurons": 66
+      },
+      {
+        "layer": 2,
+        "constant_neurons": 0,
+        "total_neurons": 440
+      },
+      {
+        "layer": 3,
+        "constant_neurons": 0,
+        "total_neurons": 220
+      }
+    ],
+    "initial_output_std": 0.13681308925151825,
+    "parameter_count": 2156,
+    "final_nonzero_count": 2156,
+    "hidden_widths": [
+      132,
+      66,
+      440,
+      220
+    ],
+    "best_epoch": 73,
+    "epochs_run": 80,
+    "best_validation_loss": 0.45776697993278503,
+    "training_seconds": 5.787659438999981,
+    "count_loss_scale": 2.7965831756591797
+  },
+  {
+    "k": 12,
+    "q": 4,
+    "task": "count",
+    "multiplier": 1,
+    "seed": 29,
+    "initialization_seed": 29,
+    "initialization_attempts": 1,
+    "initialization": "calibrated",
+    "activation_calibration": [
+      {
+        "layer": 0,
+        "constant_neurons": 0,
+        "total_neurons": 132
+      },
+      {
+        "layer": 1,
+        "constant_neurons": 0,
+        "total_neurons": 66
+      },
+      {
+        "layer": 2,
+        "constant_neurons": 0,
+        "total_neurons": 440
+      },
+      {
+        "layer": 3,
+        "constant_neurons": 0,
+        "total_neurons": 220
+      }
+    ],
+    "initial_output_std": 0.14651401340961456,
+    "parameter_count": 2156,
+    "final_nonzero_count": 2156,
+    "hidden_widths": [
+      132,
+      66,
+      440,
+      220
+    ],
+    "best_epoch": 80,
+    "epochs_run": 80,
+    "best_validation_loss": 0.43173208832740784,
+    "training_seconds": 5.75192485599996,
+    "count_loss_scale": 2.7965831756591797
+  },
+  {
+    "k": 12,
+    "q": 4,
+    "task": "count",
+    "multiplier": 1,
+    "seed": 43,
+    "initialization_seed": 43,
+    "initialization_attempts": 1,
+    "initialization": "calibrated",
+    "activation_calibration": [
+      {
+        "layer": 0,
+        "constant_neurons": 0,
+        "total_neurons": 132
+      },
+      {
+        "layer": 1,
+        "constant_neurons": 0,
+        "total_neurons": 66
+      },
+      {
+        "layer": 2,
+        "constant_neurons": 0,
+        "total_neurons": 440
+      },
+      {
+        "layer": 3,
+        "constant_neurons": 0,
+        "total_neurons": 220
+      }
+    ],
+    "initial_output_std": 0.11877791583538055,
+    "parameter_count": 2156,
+    "final_nonzero_count": 2156,
+    "hidden_widths": [
+      132,
+      66,
+      440,
+      220
+    ],
+    "best_epoch": 76,
+    "epochs_run": 80,
+    "best_validation_loss": 0.44954824447631836,
+    "training_seconds": 5.685728297999958,
+    "count_loss_scale": 2.7965831756591797
+  },
+  {
+    "k": 12,
+    "q": 4,
+    "task": "count",
+    "multiplier": 5,
+    "seed": 17,
+    "initialization_seed": 17,
+    "initialization_attempts": 1,
+    "initialization": "calibrated",
+    "activation_calibration": [
+      {
+        "layer": 0,
+        "constant_neurons": 0,
+        "total_neurons": 132
+      },
+      {
+        "layer": 1,
+        "constant_neurons": 0,
+        "total_neurons": 66
+      },
+      {
+        "layer": 2,
+        "constant_neurons": 0,
+        "total_neurons": 440
+      },
+      {
+        "layer": 3,
+        "constant_neurons": 0,
+        "total_neurons": 220
+      }
+    ],
+    "initial_output_std": 0.22623515129089355,
+    "parameter_count": 10780,
+    "final_nonzero_count": 10780,
+    "hidden_widths": [
+      132,
+      66,
+      440,
+      220
+    ],
+    "best_epoch": 33,
+    "epochs_run": 48,
+    "best_validation_loss": 0.4030410051345825,
+    "training_seconds": 3.5893542740000157,
+    "count_loss_scale": 2.7965831756591797
+  },
+  {
+    "k": 12,
+    "q": 4,
+    "task": "count",
+    "multiplier": 5,
+    "seed": 29,
+    "initialization_seed": 29,
+    "initialization_attempts": 1,
+    "initialization": "calibrated",
+    "activation_calibration": [
+      {
+        "layer": 0,
+        "constant_neurons": 0,
+        "total_neurons": 132
+      },
+      {
+        "layer": 1,
+        "constant_neurons": 0,
+        "total_neurons": 66
+      },
+      {
+        "layer": 2,
+        "constant_neurons": 0,
+        "total_neurons": 440
+      },
+      {
+        "layer": 3,
+        "constant_neurons": 0,
+        "total_neurons": 220
+      }
+    ],
+    "initial_output_std": 0.24357223510742188,
+    "parameter_count": 10780,
+    "final_nonzero_count": 10780,
+    "hidden_widths": [
+      132,
+      66,
+      440,
+      220
+    ],
+    "best_epoch": 30,
+    "epochs_run": 45,
+    "best_validation_loss": 0.4751324951648712,
+    "training_seconds": 3.3868362480000087,
+    "count_loss_scale": 2.7965831756591797
+  },
+  {
+    "k": 12,
+    "q": 4,
+    "task": "count",
+    "multiplier": 5,
+    "seed": 43,
+    "initialization_seed": 43,
+    "initialization_attempts": 1,
+    "initialization": "calibrated",
+    "activation_calibration": [
+      {
+        "layer": 0,
+        "constant_neurons": 0,
+        "total_neurons": 132
+      },
+      {
+        "layer": 1,
+        "constant_neurons": 0,
+        "total_neurons": 66
+      },
+      {
+        "layer": 2,
+        "constant_neurons": 0,
+        "total_neurons": 440
+      },
+      {
+        "layer": 3,
+        "constant_neurons": 0,
+        "total_neurons": 220
+      }
+    ],
+    "initial_output_std": 0.237775057554245,
+    "parameter_count": 10780,
+    "final_nonzero_count": 10780,
+    "hidden_widths": [
+      132,
+      66,
+      440,
+      220
+    ],
+    "best_epoch": 31,
+    "epochs_run": 46,
+    "best_validation_loss": 0.43818575143814087,
+    "training_seconds": 3.3876497270000527,
+    "count_loss_scale": 2.7965831756591797
+  },
+  {
+    "k": 14,
+    "q": 4,
+    "task": "detect",
+    "multiplier": 1,
+    "seed": 17,
+    "initialization_seed": 17,
+    "initialization_attempts": 1,
+    "initialization": "calibrated",
+    "activation_calibration": [
+      {
+        "layer": 0,
+        "constant_neurons": 0,
+        "total_neurons": 182
+      },
+      {
+        "layer": 1,
+        "constant_neurons": 0,
+        "total_neurons": 91
+      },
+      {
+        "layer": 2,
+        "constant_neurons": 0,
+        "total_neurons": 728
+      },
+      {
+        "layer": 3,
+        "constant_neurons": 0,
+        "total_neurons": 364
+      },
+      {
+        "layer": 4,
+        "constant_neurons": 74,
+        "total_neurons": 256
+      },
+      {
+        "layer": 5,
+        "constant_neurons": 74,
+        "total_neurons": 256
+      },
+      {
+        "layer": 6,
+        "constant_neurons": 37,
+        "total_neurons": 128
+      },
+      {
+        "layer": 7,
+        "constant_neurons": 37,
+        "total_neurons": 128
+      },
+      {
+        "layer": 8,
+        "constant_neurons": 18,
+        "total_neurons": 64
+      },
+      {
+        "layer": 9,
+        "constant_neurons": 18,
+        "total_neurons": 64
+      },
+      {
+        "layer": 10,
+        "constant_neurons": 9,
+        "total_neurons": 32
+      },
+      {
+        "layer": 11,
+        "constant_neurons": 9,
+        "total_neurons": 32
+      },
+      {
+        "layer": 12,
+        "constant_neurons": 4,
+        "total_neurons": 16
+      },
+      {
+        "layer": 13,
+        "constant_neurons": 4,
+        "total_neurons": 16
+      },
+      {
+        "layer": 14,
+        "constant_neurons": 2,
+        "total_neurons": 8
+      },
+      {
+        "layer": 15,
+        "constant_neurons": 2,
+        "total_neurons": 8
+      },
+      {
+        "layer": 16,
+        "constant_neurons": 1,
+        "total_neurons": 4
+      },
+      {
+        "layer": 17,
+        "constant_neurons": 1,
+        "total_neurons": 4
+      },
+      {
+        "layer": 18,
+        "constant_neurons": 0,
+        "total_neurons": 2
+      },
+      {
+        "layer": 19,
+        "constant_neurons": 0,
+        "total_neurons": 2
+      },
+      {
+        "layer": 20,
+        "constant_neurons": 0,
+        "total_neurons": 1
+      },
+      {
+        "layer": 21,
+        "constant_neurons": 0,
+        "total_neurons": 1
+      }
+    ],
+    "initial_output_std": 0.6498768925666809,
+    "parameter_count": 5502,
+    "final_nonzero_count": 5502,
+    "hidden_widths": [
+      182,
+      91,
+      728,
+      364,
+      256,
+      256,
+      128,
+      128,
+      64,
+      64,
+      32,
+      32,
+      16,
+      16,
+      8,
+      8,
+      4,
+      4,
+      2,
+      2,
+      1,
+      1
+    ],
+    "best_epoch": 79,
+    "epochs_run": 80,
+    "best_validation_loss": 0.303485244512558,
+    "training_seconds": 21.466958963000025,
+    "count_loss_scale": 1.0
+  },
+  {
+    "k": 14,
+    "q": 4,
+    "task": "detect",
+    "multiplier": 1,
+    "seed": 29,
+    "initialization_seed": 29,
+    "initialization_attempts": 1,
+    "initialization": "calibrated",
+    "activation_calibration": [
+      {
+        "layer": 0,
+        "constant_neurons": 0,
+        "total_neurons": 182
+      },
+      {
+        "layer": 1,
+        "constant_neurons": 0,
+        "total_neurons": 91
+      },
+      {
+        "layer": 2,
+        "constant_neurons": 0,
+        "total_neurons": 728
+      },
+      {
+        "layer": 3,
+        "constant_neurons": 0,
+        "total_neurons": 364
+      },
+      {
+        "layer": 4,
+        "constant_neurons": 74,
+        "total_neurons": 256
+      },
+      {
+        "layer": 5,
+        "constant_neurons": 74,
+        "total_neurons": 256
+      },
+      {
+        "layer": 6,
+        "constant_neurons": 37,
+        "total_neurons": 128
+      },
+      {
+        "layer": 7,
+        "constant_neurons": 37,
+        "total_neurons": 128
+      },
+      {
+        "layer": 8,
+        "constant_neurons": 18,
+        "total_neurons": 64
+      },
+      {
+        "layer": 9,
+        "constant_neurons": 18,
+        "total_neurons": 64
+      },
+      {
+        "layer": 10,
+        "constant_neurons": 9,
+        "total_neurons": 32
+      },
+      {
+        "layer": 11,
+        "constant_neurons": 9,
+        "total_neurons": 32
+      },
+      {
+        "layer": 12,
+        "constant_neurons": 4,
+        "total_neurons": 16
+      },
+      {
+        "layer": 13,
+        "constant_neurons": 4,
+        "total_neurons": 16
+      },
+      {
+        "layer": 14,
+        "constant_neurons": 2,
+        "total_neurons": 8
+      },
+      {
+        "layer": 15,
+        "constant_neurons": 2,
+        "total_neurons": 8
+      },
+      {
+        "layer": 16,
+        "constant_neurons": 1,
+        "total_neurons": 4
+      },
+      {
+        "layer": 17,
+        "constant_neurons": 1,
+        "total_neurons": 4
+      },
+      {
+        "layer": 18,
+        "constant_neurons": 0,
+        "total_neurons": 2
+      },
+      {
+        "layer": 19,
+        "constant_neurons": 0,
+        "total_neurons": 2
+      },
+      {
+        "layer": 20,
+        "constant_neurons": 0,
+        "total_neurons": 1
+      },
+      {
+        "layer": 21,
+        "constant_neurons": 0,
+        "total_neurons": 1
+      }
+    ],
+    "initial_output_std": 0.8705834746360779,
+    "parameter_count": 5502,
+    "final_nonzero_count": 5502,
+    "hidden_widths": [
+      182,
+      91,
+      728,
+      364,
+      256,
+      256,
+      128,
+      128,
+      64,
+      64,
+      32,
+      32,
+      16,
+      16,
+      8,
+      8,
+      4,
+      4,
+      2,
+      2,
+      1,
+      1
+    ],
+    "best_epoch": 80,
+    "epochs_run": 80,
+    "best_validation_loss": 0.42279019951820374,
+    "training_seconds": 20.369912098999976,
+    "count_loss_scale": 1.0
+  },
+  {
+    "k": 14,
+    "q": 4,
+    "task": "detect",
+    "multiplier": 1,
+    "seed": 43,
+    "initialization_seed": 43,
+    "initialization_attempts": 1,
+    "initialization": "calibrated",
+    "activation_calibration": [
+      {
+        "layer": 0,
+        "constant_neurons": 0,
+        "total_neurons": 182
+      },
+      {
+        "layer": 1,
+        "constant_neurons": 0,
+        "total_neurons": 91
+      },
+      {
+        "layer": 2,
+        "constant_neurons": 0,
+        "total_neurons": 728
+      },
+      {
+        "layer": 3,
+        "constant_neurons": 0,
+        "total_neurons": 364
+      },
+      {
+        "layer": 4,
+        "constant_neurons": 74,
+        "total_neurons": 256
+      },
+      {
+        "layer": 5,
+        "constant_neurons": 74,
+        "total_neurons": 256
+      },
+      {
+        "layer": 6,
+        "constant_neurons": 37,
+        "total_neurons": 128
+      },
+      {
+        "layer": 7,
+        "constant_neurons": 37,
+        "total_neurons": 128
+      },
+      {
+        "layer": 8,
+        "constant_neurons": 18,
+        "total_neurons": 64
+      },
+      {
+        "layer": 9,
+        "constant_neurons": 18,
+        "total_neurons": 64
+      },
+      {
+        "layer": 10,
+        "constant_neurons": 9,
+        "total_neurons": 32
+      },
+      {
+        "layer": 11,
+        "constant_neurons": 9,
+        "total_neurons": 32
+      },
+      {
+        "layer": 12,
+        "constant_neurons": 4,
+        "total_neurons": 16
+      },
+      {
+        "layer": 13,
+        "constant_neurons": 4,
+        "total_neurons": 16
+      },
+      {
+        "layer": 14,
+        "constant_neurons": 2,
+        "total_neurons": 8
+      },
+      {
+        "layer": 15,
+        "constant_neurons": 2,
+        "total_neurons": 8
+      },
+      {
+        "layer": 16,
+        "constant_neurons": 1,
+        "total_neurons": 4
+      },
+      {
+        "layer": 17,
+        "constant_neurons": 1,
+        "total_neurons": 4
+      },
+      {
+        "layer": 18,
+        "constant_neurons": 0,
+        "total_neurons": 2
+      },
+      {
+        "layer": 19,
+        "constant_neurons": 0,
+        "total_neurons": 2
+      },
+      {
+        "layer": 20,
+        "constant_neurons": 0,
+        "total_neurons": 1
+      },
+      {
+        "layer": 21,
+        "constant_neurons": 0,
+        "total_neurons": 1
+      }
+    ],
+    "initial_output_std": 0.5851070284843445,
+    "parameter_count": 5502,
+    "final_nonzero_count": 5502,
+    "hidden_widths": [
+      182,
+      91,
+      728,
+      364,
+      256,
+      256,
+      128,
+      128,
+      64,
+      64,
+      32,
+      32,
+      16,
+      16,
+      8,
+      8,
+      4,
+      4,
+      2,
+      2,
+      1,
+      1
+    ],
+    "best_epoch": 78,
+    "epochs_run": 80,
+    "best_validation_loss": 0.323932945728302,
+    "training_seconds": 19.851218345000007,
+    "count_loss_scale": 1.0
+  },
+  {
+    "k": 14,
+    "q": 4,
+    "task": "detect",
+    "multiplier": 5,
+    "seed": 17,
+    "initialization_seed": 17,
+    "initialization_attempts": 1,
+    "initialization": "calibrated",
+    "activation_calibration": [
+      {
+        "layer": 0,
+        "constant_neurons": 0,
+        "total_neurons": 182
+      },
+      {
+        "layer": 1,
+        "constant_neurons": 0,
+        "total_neurons": 91
+      },
+      {
+        "layer": 2,
+        "constant_neurons": 0,
+        "total_neurons": 728
+      },
+      {
+        "layer": 3,
+        "constant_neurons": 0,
+        "total_neurons": 364
+      },
+      {
+        "layer": 4,
+        "constant_neurons": 0,
+        "total_neurons": 256
+      },
+      {
+        "layer": 5,
+        "constant_neurons": 0,
+        "total_neurons": 256
+      },
+      {
+        "layer": 6,
+        "constant_neurons": 0,
+        "total_neurons": 128
+      },
+      {
+        "layer": 7,
+        "constant_neurons": 0,
+        "total_neurons": 128
+      },
+      {
+        "layer": 8,
+        "constant_neurons": 0,
+        "total_neurons": 64
+      },
+      {
+        "layer": 9,
+        "constant_neurons": 0,
+        "total_neurons": 64
+      },
+      {
+        "layer": 10,
+        "constant_neurons": 0,
+        "total_neurons": 32
+      },
+      {
+        "layer": 11,
+        "constant_neurons": 0,
+        "total_neurons": 32
+      },
+      {
+        "layer": 12,
+        "constant_neurons": 0,
+        "total_neurons": 16
+      },
+      {
+        "layer": 13,
+        "constant_neurons": 0,
+        "total_neurons": 16
+      },
+      {
+        "layer": 14,
+        "constant_neurons": 0,
+        "total_neurons": 8
+      },
+      {
+        "layer": 15,
+        "constant_neurons": 0,
+        "total_neurons": 8
+      },
+      {
+        "layer": 16,
+        "constant_neurons": 0,
+        "total_neurons": 4
+      },
+      {
+        "layer": 17,
+        "constant_neurons": 0,
+        "total_neurons": 4
+      },
+      {
+        "layer": 18,
+        "constant_neurons": 0,
+        "total_neurons": 2
+      },
+      {
+        "layer": 19,
+        "constant_neurons": 0,
+        "total_neurons": 2
+      },
+      {
+        "layer": 20,
+        "constant_neurons": 0,
+        "total_neurons": 1
+      },
+      {
+        "layer": 21,
+        "constant_neurons": 0,
+        "total_neurons": 1
+      }
+    ],
+    "initial_output_std": 0.3317447900772095,
+    "parameter_count": 27510,
+    "final_nonzero_count": 27510,
+    "hidden_widths": [
+      182,
+      91,
+      728,
+      364,
+      256,
+      256,
+      128,
+      128,
+      64,
+      64,
+      32,
+      32,
+      16,
+      16,
+      8,
+      8,
+      4,
+      4,
+      2,
+      2,
+      1,
+      1
+    ],
+    "best_epoch": 56,
+    "epochs_run": 71,
+    "best_validation_loss": 0.25057849287986755,
+    "training_seconds": 18.065368618000093,
+    "count_loss_scale": 1.0
+  },
+  {
+    "k": 14,
+    "q": 4,
+    "task": "detect",
+    "multiplier": 5,
+    "seed": 29,
+    "initialization_seed": 29,
+    "initialization_attempts": 1,
+    "initialization": "calibrated",
+    "activation_calibration": [
+      {
+        "layer": 0,
+        "constant_neurons": 0,
+        "total_neurons": 182
+      },
+      {
+        "layer": 1,
+        "constant_neurons": 0,
+        "total_neurons": 91
+      },
+      {
+        "layer": 2,
+        "constant_neurons": 0,
+        "total_neurons": 728
+      },
+      {
+        "layer": 3,
+        "constant_neurons": 0,
+        "total_neurons": 364
+      },
+      {
+        "layer": 4,
+        "constant_neurons": 0,
+        "total_neurons": 256
+      },
+      {
+        "layer": 5,
+        "constant_neurons": 0,
+        "total_neurons": 256
+      },
+      {
+        "layer": 6,
+        "constant_neurons": 0,
+        "total_neurons": 128
+      },
+      {
+        "layer": 7,
+        "constant_neurons": 0,
+        "total_neurons": 128
+      },
+      {
+        "layer": 8,
+        "constant_neurons": 0,
+        "total_neurons": 64
+      },
+      {
+        "layer": 9,
+        "constant_neurons": 0,
+        "total_neurons": 64
+      },
+      {
+        "layer": 10,
+        "constant_neurons": 0,
+        "total_neurons": 32
+      },
+      {
+        "layer": 11,
+        "constant_neurons": 0,
+        "total_neurons": 32
+      },
+      {
+        "layer": 12,
+        "constant_neurons": 0,
+        "total_neurons": 16
+      },
+      {
+        "layer": 13,
+        "constant_neurons": 0,
+        "total_neurons": 16
+      },
+      {
+        "layer": 14,
+        "constant_neurons": 0,
+        "total_neurons": 8
+      },
+      {
+        "layer": 15,
+        "constant_neurons": 0,
+        "total_neurons": 8
+      },
+      {
+        "layer": 16,
+        "constant_neurons": 0,
+        "total_neurons": 4
+      },
+      {
+        "layer": 17,
+        "constant_neurons": 0,
+        "total_neurons": 4
+      },
+      {
+        "layer": 18,
+        "constant_neurons": 0,
+        "total_neurons": 2
+      },
+      {
+        "layer": 19,
+        "constant_neurons": 0,
+        "total_neurons": 2
+      },
+      {
+        "layer": 20,
+        "constant_neurons": 0,
+        "total_neurons": 1
+      },
+      {
+        "layer": 21,
+        "constant_neurons": 0,
+        "total_neurons": 1
+      }
+    ],
+    "initial_output_std": 0.6467449069023132,
+    "parameter_count": 27510,
+    "final_nonzero_count": 27510,
+    "hidden_widths": [
+      182,
+      91,
+      728,
+      364,
+      256,
+      256,
+      128,
+      128,
+      64,
+      64,
+      32,
+      32,
+      16,
+      16,
+      8,
+      8,
+      4,
+      4,
+      2,
+      2,
+      1,
+      1
+    ],
+    "best_epoch": 78,
+    "epochs_run": 80,
+    "best_validation_loss": 0.22830522060394287,
+    "training_seconds": 18.982668057999945,
+    "count_loss_scale": 1.0
+  },
+  {
+    "k": 14,
+    "q": 4,
+    "task": "detect",
+    "multiplier": 5,
+    "seed": 43,
+    "initialization_seed": 43,
+    "initialization_attempts": 1,
+    "initialization": "calibrated",
+    "activation_calibration": [
+      {
+        "layer": 0,
+        "constant_neurons": 0,
+        "total_neurons": 182
+      },
+      {
+        "layer": 1,
+        "constant_neurons": 0,
+        "total_neurons": 91
+      },
+      {
+        "layer": 2,
+        "constant_neurons": 0,
+        "total_neurons": 728
+      },
+      {
+        "layer": 3,
+        "constant_neurons": 0,
+        "total_neurons": 364
+      },
+      {
+        "layer": 4,
+        "constant_neurons": 0,
+        "total_neurons": 256
+      },
+      {
+        "layer": 5,
+        "constant_neurons": 0,
+        "total_neurons": 256
+      },
+      {
+        "layer": 6,
+        "constant_neurons": 0,
+        "total_neurons": 128
+      },
+      {
+        "layer": 7,
+        "constant_neurons": 0,
+        "total_neurons": 128
+      },
+      {
+        "layer": 8,
+        "constant_neurons": 0,
+        "total_neurons": 64
+      },
+      {
+        "layer": 9,
+        "constant_neurons": 0,
+        "total_neurons": 64
+      },
+      {
+        "layer": 10,
+        "constant_neurons": 0,
+        "total_neurons": 32
+      },
+      {
+        "layer": 11,
+        "constant_neurons": 0,
+        "total_neurons": 32
+      },
+      {
+        "layer": 12,
+        "constant_neurons": 0,
+        "total_neurons": 16
+      },
+      {
+        "layer": 13,
+        "constant_neurons": 0,
+        "total_neurons": 16
+      },
+      {
+        "layer": 14,
+        "constant_neurons": 0,
+        "total_neurons": 8
+      },
+      {
+        "layer": 15,
+        "constant_neurons": 0,
+        "total_neurons": 8
+      },
+      {
+        "layer": 16,
+        "constant_neurons": 0,
+        "total_neurons": 4
+      },
+      {
+        "layer": 17,
+        "constant_neurons": 0,
+        "total_neurons": 4
+      },
+      {
+        "layer": 18,
+        "constant_neurons": 0,
+        "total_neurons": 2
+      },
+      {
+        "layer": 19,
+        "constant_neurons": 0,
+        "total_neurons": 2
+      },
+      {
+        "layer": 20,
+        "constant_neurons": 0,
+        "total_neurons": 1
+      },
+      {
+        "layer": 21,
+        "constant_neurons": 0,
+        "total_neurons": 1
+      }
+    ],
+    "initial_output_std": 0.8281731009483337,
+    "parameter_count": 27510,
+    "final_nonzero_count": 27510,
+    "hidden_widths": [
+      182,
+      91,
+      728,
+      364,
+      256,
+      256,
+      128,
+      128,
+      64,
+      64,
+      32,
+      32,
+      16,
+      16,
+      8,
+      8,
+      4,
+      4,
+      2,
+      2,
+      1,
+      1
+    ],
+    "best_epoch": 52,
+    "epochs_run": 67,
+    "best_validation_loss": 0.27160802483558655,
+    "training_seconds": 16.24733254900002,
+    "count_loss_scale": 1.0
+  },
+  {
+    "k": 14,
+    "q": 4,
+    "task": "count",
+    "multiplier": 1,
+    "seed": 17,
+    "initialization_seed": 17,
+    "initialization_attempts": 1,
+    "initialization": "calibrated",
+    "activation_calibration": [
+      {
+        "layer": 0,
+        "constant_neurons": 0,
+        "total_neurons": 182
+      },
+      {
+        "layer": 1,
+        "constant_neurons": 0,
+        "total_neurons": 91
+      },
+      {
+        "layer": 2,
+        "constant_neurons": 0,
+        "total_neurons": 728
+      },
+      {
+        "layer": 3,
+        "constant_neurons": 0,
+        "total_neurons": 364
+      }
+    ],
+    "initial_output_std": 0.0887695774435997,
+    "parameter_count": 3458,
+    "final_nonzero_count": 3458,
+    "hidden_widths": [
+      182,
+      91,
+      728,
+      364
+    ],
+    "best_epoch": 51,
+    "epochs_run": 66,
+    "best_validation_loss": 0.5198307633399963,
+    "training_seconds": 8.799185172000307,
+    "count_loss_scale": 2.5749754905700684
+  },
+  {
+    "k": 14,
+    "q": 4,
+    "task": "count",
+    "multiplier": 1,
+    "seed": 29,
+    "initialization_seed": 29,
+    "initialization_attempts": 1,
+    "initialization": "calibrated",
+    "activation_calibration": [
+      {
+        "layer": 0,
+        "constant_neurons": 0,
+        "total_neurons": 182
+      },
+      {
+        "layer": 1,
+        "constant_neurons": 0,
+        "total_neurons": 91
+      },
+      {
+        "layer": 2,
+        "constant_neurons": 0,
+        "total_neurons": 728
+      },
+      {
+        "layer": 3,
+        "constant_neurons": 0,
+        "total_neurons": 364
+      }
+    ],
+    "initial_output_std": 0.08951455354690552,
+    "parameter_count": 3458,
+    "final_nonzero_count": 3458,
+    "hidden_widths": [
+      182,
+      91,
+      728,
+      364
+    ],
+    "best_epoch": 74,
+    "epochs_run": 80,
+    "best_validation_loss": 0.5531104207038879,
+    "training_seconds": 11.894629133999842,
+    "count_loss_scale": 2.5749754905700684
+  },
+  {
+    "k": 14,
+    "q": 4,
+    "task": "count",
+    "multiplier": 1,
+    "seed": 43,
+    "initialization_seed": 43,
+    "initialization_attempts": 1,
+    "initialization": "calibrated",
+    "activation_calibration": [
+      {
+        "layer": 0,
+        "constant_neurons": 0,
+        "total_neurons": 182
+      },
+      {
+        "layer": 1,
+        "constant_neurons": 0,
+        "total_neurons": 91
+      },
+      {
+        "layer": 2,
+        "constant_neurons": 0,
+        "total_neurons": 728
+      },
+      {
+        "layer": 3,
+        "constant_neurons": 0,
+        "total_neurons": 364
+      }
+    ],
+    "initial_output_std": 0.10312323272228241,
+    "parameter_count": 3458,
+    "final_nonzero_count": 3458,
+    "hidden_widths": [
+      182,
+      91,
+      728,
+      364
+    ],
+    "best_epoch": 77,
+    "epochs_run": 80,
+    "best_validation_loss": 0.54181969165802,
+    "training_seconds": 10.600006669999857,
+    "count_loss_scale": 2.5749754905700684
+  },
+  {
+    "k": 14,
+    "q": 4,
+    "task": "count",
+    "multiplier": 5,
+    "seed": 17,
+    "initialization_seed": 17,
+    "initialization_attempts": 1,
+    "initialization": "calibrated",
+    "activation_calibration": [
+      {
+        "layer": 0,
+        "constant_neurons": 0,
+        "total_neurons": 182
+      },
+      {
+        "layer": 1,
+        "constant_neurons": 0,
+        "total_neurons": 91
+      },
+      {
+        "layer": 2,
+        "constant_neurons": 0,
+        "total_neurons": 728
+      },
+      {
+        "layer": 3,
+        "constant_neurons": 0,
+        "total_neurons": 364
+      }
+    ],
+    "initial_output_std": 0.201690673828125,
+    "parameter_count": 17290,
+    "final_nonzero_count": 17290,
+    "hidden_widths": [
+      182,
+      91,
+      728,
+      364
+    ],
+    "best_epoch": 24,
+    "epochs_run": 39,
+    "best_validation_loss": 0.5735849738121033,
+    "training_seconds": 5.311960663999798,
+    "count_loss_scale": 2.5749754905700684
+  },
+  {
+    "k": 14,
+    "q": 4,
+    "task": "count",
+    "multiplier": 5,
+    "seed": 29,
+    "initialization_seed": 29,
+    "initialization_attempts": 1,
+    "initialization": "calibrated",
+    "activation_calibration": [
+      {
+        "layer": 0,
+        "constant_neurons": 0,
+        "total_neurons": 182
+      },
+      {
+        "layer": 1,
+        "constant_neurons": 0,
+        "total_neurons": 91
+      },
+      {
+        "layer": 2,
+        "constant_neurons": 0,
+        "total_neurons": 728
+      },
+      {
+        "layer": 3,
+        "constant_neurons": 0,
+        "total_neurons": 364
+      }
+    ],
+    "initial_output_std": 0.20012125372886658,
+    "parameter_count": 17290,
+    "final_nonzero_count": 17290,
+    "hidden_widths": [
+      182,
+      91,
+      728,
+      364
+    ],
+    "best_epoch": 24,
+    "epochs_run": 39,
+    "best_validation_loss": 0.509334146976471,
+    "training_seconds": 4.855807138000273,
+    "count_loss_scale": 2.5749754905700684
+  },
+  {
+    "k": 14,
+    "q": 4,
+    "task": "count",
+    "multiplier": 5,
+    "seed": 43,
+    "initialization_seed": 43,
+    "initialization_attempts": 1,
+    "initialization": "calibrated",
+    "activation_calibration": [
+      {
+        "layer": 0,
+        "constant_neurons": 0,
+        "total_neurons": 182
+      },
+      {
+        "layer": 1,
+        "constant_neurons": 0,
+        "total_neurons": 91
+      },
+      {
+        "layer": 2,
+        "constant_neurons": 0,
+        "total_neurons": 728
+      },
+      {
+        "layer": 3,
+        "constant_neurons": 0,
+        "total_neurons": 364
+      }
+    ],
+    "initial_output_std": 0.22472351789474487,
+    "parameter_count": 17290,
+    "final_nonzero_count": 17290,
+    "hidden_widths": [
+      182,
+      91,
+      728,
+      364
+    ],
+    "best_epoch": 26,
+    "epochs_run": 41,
+    "best_validation_loss": 0.5852323770523071,
+    "training_seconds": 5.108223774999715,
+    "count_loss_scale": 2.5749754905700684
+  },
+  {
+    "k": 16,
+    "q": 4,
+    "task": "detect",
+    "multiplier": 1,
+    "seed": 17,
+    "initialization_seed": 17,
+    "initialization_attempts": 1,
+    "initialization": "calibrated",
+    "activation_calibration": [
+      {
+        "layer": 0,
+        "constant_neurons": 0,
+        "total_neurons": 240
+      },
+      {
+        "layer": 1,
+        "constant_neurons": 0,
+        "total_neurons": 120
+      },
+      {
+        "layer": 2,
+        "constant_neurons": 0,
+        "total_neurons": 1120
+      },
+      {
+        "layer": 3,
+        "constant_neurons": 0,
+        "total_neurons": 560
+      },
+      {
+        "layer": 4,
+        "constant_neurons": 232,
+        "total_neurons": 512
+      },
+      {
+        "layer": 5,
+        "constant_neurons": 232,
+        "total_neurons": 512
+      },
+      {
+        "layer": 6,
+        "constant_neurons": 116,
+        "total_neurons": 256
+      },
+      {
+        "layer": 7,
+        "constant_neurons": 116,
+        "total_neurons": 256
+      },
+      {
+        "layer": 8,
+        "constant_neurons": 58,
+        "total_neurons": 128
+      },
+      {
+        "layer": 9,
+        "constant_neurons": 58,
+        "total_neurons": 128
+      },
+      {
+        "layer": 10,
+        "constant_neurons": 29,
+        "total_neurons": 64
+      },
+      {
+        "layer": 11,
+        "constant_neurons": 29,
+        "total_neurons": 64
+      },
+      {
+        "layer": 12,
+        "constant_neurons": 14,
+        "total_neurons": 32
+      },
+      {
+        "layer": 13,
+        "constant_neurons": 14,
+        "total_neurons": 32
+      },
+      {
+        "layer": 14,
+        "constant_neurons": 7,
+        "total_neurons": 16
+      },
+      {
+        "layer": 15,
+        "constant_neurons": 7,
+        "total_neurons": 16
+      },
+      {
+        "layer": 16,
+        "constant_neurons": 3,
+        "total_neurons": 8
+      },
+      {
+        "layer": 17,
+        "constant_neurons": 3,
+        "total_neurons": 8
+      },
+      {
+        "layer": 18,
+        "constant_neurons": 1,
+        "total_neurons": 4
+      },
+      {
+        "layer": 19,
+        "constant_neurons": 1,
+        "total_neurons": 4
+      },
+      {
+        "layer": 20,
+        "constant_neurons": 0,
+        "total_neurons": 2
+      },
+      {
+        "layer": 21,
+        "constant_neurons": 0,
+        "total_neurons": 2
+      },
+      {
+        "layer": 22,
+        "constant_neurons": 0,
+        "total_neurons": 1
+      },
+      {
+        "layer": 23,
+        "constant_neurons": 0,
+        "total_neurons": 1
+      }
+    ],
+    "initial_output_std": 0.6833112835884094,
+    "parameter_count": 9292,
+    "final_nonzero_count": 9292,
+    "hidden_widths": [
+      240,
+      120,
+      1120,
+      560,
+      512,
+      512,
+      256,
+      256,
+      128,
+      128,
+      64,
+      64,
+      32,
+      32,
+      16,
+      16,
+      8,
+      8,
+      4,
+      4,
+      2,
+      2,
+      1,
+      1
+    ],
+    "best_epoch": 51,
+    "epochs_run": 66,
+    "best_validation_loss": 0.3015001714229584,
+    "training_seconds": 35.97860493799999,
+    "count_loss_scale": 1.0
+  },
+  {
+    "k": 16,
+    "q": 4,
+    "task": "detect",
+    "multiplier": 1,
+    "seed": 29,
+    "initialization_seed": 29,
+    "initialization_attempts": 1,
+    "initialization": "calibrated",
+    "activation_calibration": [
+      {
+        "layer": 0,
+        "constant_neurons": 0,
+        "total_neurons": 240
+      },
+      {
+        "layer": 1,
+        "constant_neurons": 0,
+        "total_neurons": 120
+      },
+      {
+        "layer": 2,
+        "constant_neurons": 0,
+        "total_neurons": 1120
+      },
+      {
+        "layer": 3,
+        "constant_neurons": 0,
+        "total_neurons": 560
+      },
+      {
+        "layer": 4,
+        "constant_neurons": 232,
+        "total_neurons": 512
+      },
+      {
+        "layer": 5,
+        "constant_neurons": 232,
+        "total_neurons": 512
+      },
+      {
+        "layer": 6,
+        "constant_neurons": 116,
+        "total_neurons": 256
+      },
+      {
+        "layer": 7,
+        "constant_neurons": 116,
+        "total_neurons": 256
+      },
+      {
+        "layer": 8,
+        "constant_neurons": 58,
+        "total_neurons": 128
+      },
+      {
+        "layer": 9,
+        "constant_neurons": 58,
+        "total_neurons": 128
+      },
+      {
+        "layer": 10,
+        "constant_neurons": 29,
+        "total_neurons": 64
+      },
+      {
+        "layer": 11,
+        "constant_neurons": 29,
+        "total_neurons": 64
+      },
+      {
+        "layer": 12,
+        "constant_neurons": 14,
+        "total_neurons": 32
+      },
+      {
+        "layer": 13,
+        "constant_neurons": 14,
+        "total_neurons": 32
+      },
+      {
+        "layer": 14,
+        "constant_neurons": 7,
+        "total_neurons": 16
+      },
+      {
+        "layer": 15,
+        "constant_neurons": 7,
+        "total_neurons": 16
+      },
+      {
+        "layer": 16,
+        "constant_neurons": 3,
+        "total_neurons": 8
+      },
+      {
+        "layer": 17,
+        "constant_neurons": 3,
+        "total_neurons": 8
+      },
+      {
+        "layer": 18,
+        "constant_neurons": 1,
+        "total_neurons": 4
+      },
+      {
+        "layer": 19,
+        "constant_neurons": 1,
+        "total_neurons": 4
+      },
+      {
+        "layer": 20,
+        "constant_neurons": 0,
+        "total_neurons": 2
+      },
+      {
+        "layer": 21,
+        "constant_neurons": 0,
+        "total_neurons": 2
+      },
+      {
+        "layer": 22,
+        "constant_neurons": 0,
+        "total_neurons": 1
+      },
+      {
+        "layer": 23,
+        "constant_neurons": 0,
+        "total_neurons": 1
+      }
+    ],
+    "initial_output_std": 0.5920785665512085,
+    "parameter_count": 9292,
+    "final_nonzero_count": 9292,
+    "hidden_widths": [
+      240,
+      120,
+      1120,
+      560,
+      512,
+      512,
+      256,
+      256,
+      128,
+      128,
+      64,
+      64,
+      32,
+      32,
+      16,
+      16,
+      8,
+      8,
+      4,
+      4,
+      2,
+      2,
+      1,
+      1
+    ],
+    "best_epoch": 59,
+    "epochs_run": 74,
+    "best_validation_loss": 0.3054051399230957,
+    "training_seconds": 43.048761342000034,
+    "count_loss_scale": 1.0
+  },
+  {
+    "k": 16,
+    "q": 4,
+    "task": "detect",
+    "multiplier": 1,
+    "seed": 43,
+    "initialization_seed": 43,
+    "initialization_attempts": 1,
+    "initialization": "calibrated",
+    "activation_calibration": [
+      {
+        "layer": 0,
+        "constant_neurons": 0,
+        "total_neurons": 240
+      },
+      {
+        "layer": 1,
+        "constant_neurons": 0,
+        "total_neurons": 120
+      },
+      {
+        "layer": 2,
+        "constant_neurons": 0,
+        "total_neurons": 1120
+      },
+      {
+        "layer": 3,
+        "constant_neurons": 0,
+        "total_neurons": 560
+      },
+      {
+        "layer": 4,
+        "constant_neurons": 232,
+        "total_neurons": 512
+      },
+      {
+        "layer": 5,
+        "constant_neurons": 232,
+        "total_neurons": 512
+      },
+      {
+        "layer": 6,
+        "constant_neurons": 116,
+        "total_neurons": 256
+      },
+      {
+        "layer": 7,
+        "constant_neurons": 116,
+        "total_neurons": 256
+      },
+      {
+        "layer": 8,
+        "constant_neurons": 58,
+        "total_neurons": 128
+      },
+      {
+        "layer": 9,
+        "constant_neurons": 58,
+        "total_neurons": 128
+      },
+      {
+        "layer": 10,
+        "constant_neurons": 29,
+        "total_neurons": 64
+      },
+      {
+        "layer": 11,
+        "constant_neurons": 29,
+        "total_neurons": 64
+      },
+      {
+        "layer": 12,
+        "constant_neurons": 14,
+        "total_neurons": 32
+      },
+      {
+        "layer": 13,
+        "constant_neurons": 14,
+        "total_neurons": 32
+      },
+      {
+        "layer": 14,
+        "constant_neurons": 7,
+        "total_neurons": 16
+      },
+      {
+        "layer": 15,
+        "constant_neurons": 7,
+        "total_neurons": 16
+      },
+      {
+        "layer": 16,
+        "constant_neurons": 3,
+        "total_neurons": 8
+      },
+      {
+        "layer": 17,
+        "constant_neurons": 3,
+        "total_neurons": 8
+      },
+      {
+        "layer": 18,
+        "constant_neurons": 1,
+        "total_neurons": 4
+      },
+      {
+        "layer": 19,
+        "constant_neurons": 1,
+        "total_neurons": 4
+      },
+      {
+        "layer": 20,
+        "constant_neurons": 0,
+        "total_neurons": 2
+      },
+      {
+        "layer": 21,
+        "constant_neurons": 0,
+        "total_neurons": 2
+      },
+      {
+        "layer": 22,
+        "constant_neurons": 0,
+        "total_neurons": 1
+      },
+      {
+        "layer": 23,
+        "constant_neurons": 0,
+        "total_neurons": 1
+      }
+    ],
+    "initial_output_std": 0.20111840963363647,
+    "parameter_count": 9292,
+    "final_nonzero_count": 9292,
+    "hidden_widths": [
+      240,
+      120,
+      1120,
+      560,
+      512,
+      512,
+      256,
+      256,
+      128,
+      128,
+      64,
+      64,
+      32,
+      32,
+      16,
+      16,
+      8,
+      8,
+      4,
+      4,
+      2,
+      2,
+      1,
+      1
+    ],
+    "best_epoch": 79,
+    "epochs_run": 80,
+    "best_validation_loss": 0.3973632752895355,
+    "training_seconds": 43.43030756100006,
+    "count_loss_scale": 1.0
+  },
+  {
+    "k": 16,
+    "q": 4,
+    "task": "detect",
+    "multiplier": 5,
+    "seed": 17,
+    "initialization_seed": 17,
+    "initialization_attempts": 1,
+    "initialization": "calibrated",
+    "activation_calibration": [
+      {
+        "layer": 0,
+        "constant_neurons": 0,
+        "total_neurons": 240
+      },
+      {
+        "layer": 1,
+        "constant_neurons": 0,
+        "total_neurons": 120
+      },
+      {
+        "layer": 2,
+        "constant_neurons": 0,
+        "total_neurons": 1120
+      },
+      {
+        "layer": 3,
+        "constant_neurons": 0,
+        "total_neurons": 560
+      },
+      {
+        "layer": 4,
+        "constant_neurons": 0,
+        "total_neurons": 512
+      },
+      {
+        "layer": 5,
+        "constant_neurons": 0,
+        "total_neurons": 512
+      },
+      {
+        "layer": 6,
+        "constant_neurons": 0,
+        "total_neurons": 256
+      },
+      {
+        "layer": 7,
+        "constant_neurons": 0,
+        "total_neurons": 256
+      },
+      {
+        "layer": 8,
+        "constant_neurons": 0,
+        "total_neurons": 128
+      },
+      {
+        "layer": 9,
+        "constant_neurons": 0,
+        "total_neurons": 128
+      },
+      {
+        "layer": 10,
+        "constant_neurons": 0,
+        "total_neurons": 64
+      },
+      {
+        "layer": 11,
+        "constant_neurons": 0,
+        "total_neurons": 64
+      },
+      {
+        "layer": 12,
+        "constant_neurons": 0,
+        "total_neurons": 32
+      },
+      {
+        "layer": 13,
+        "constant_neurons": 0,
+        "total_neurons": 32
+      },
+      {
+        "layer": 14,
+        "constant_neurons": 0,
+        "total_neurons": 16
+      },
+      {
+        "layer": 15,
+        "constant_neurons": 0,
+        "total_neurons": 16
+      },
+      {
+        "layer": 16,
+        "constant_neurons": 0,
+        "total_neurons": 8
+      },
+      {
+        "layer": 17,
+        "constant_neurons": 0,
+        "total_neurons": 8
+      },
+      {
+        "layer": 18,
+        "constant_neurons": 0,
+        "total_neurons": 4
+      },
+      {
+        "layer": 19,
+        "constant_neurons": 0,
+        "total_neurons": 4
+      },
+      {
+        "layer": 20,
+        "constant_neurons": 0,
+        "total_neurons": 2
+      },
+      {
+        "layer": 21,
+        "constant_neurons": 0,
+        "total_neurons": 2
+      },
+      {
+        "layer": 22,
+        "constant_neurons": 0,
+        "total_neurons": 1
+      },
+      {
+        "layer": 23,
+        "constant_neurons": 0,
+        "total_neurons": 1
+      }
+    ],
+    "initial_output_std": 0.6836339831352234,
+    "parameter_count": 46460,
+    "final_nonzero_count": 46460,
+    "hidden_widths": [
+      240,
+      120,
+      1120,
+      560,
+      512,
+      512,
+      256,
+      256,
+      128,
+      128,
+      64,
+      64,
+      32,
+      32,
+      16,
+      16,
+      8,
+      8,
+      4,
+      4,
+      2,
+      2,
+      1,
+      1
+    ],
+    "best_epoch": 29,
+    "epochs_run": 44,
+    "best_validation_loss": 0.2965603470802307,
+    "training_seconds": 23.224724427000183,
+    "count_loss_scale": 1.0
+  },
+  {
+    "k": 16,
+    "q": 4,
+    "task": "detect",
+    "multiplier": 5,
+    "seed": 29,
+    "initialization_seed": 29,
+    "initialization_attempts": 1,
+    "initialization": "calibrated",
+    "activation_calibration": [
+      {
+        "layer": 0,
+        "constant_neurons": 0,
+        "total_neurons": 240
+      },
+      {
+        "layer": 1,
+        "constant_neurons": 0,
+        "total_neurons": 120
+      },
+      {
+        "layer": 2,
+        "constant_neurons": 0,
+        "total_neurons": 1120
+      },
+      {
+        "layer": 3,
+        "constant_neurons": 0,
+        "total_neurons": 560
+      },
+      {
+        "layer": 4,
+        "constant_neurons": 0,
+        "total_neurons": 512
+      },
+      {
+        "layer": 5,
+        "constant_neurons": 0,
+        "total_neurons": 512
+      },
+      {
+        "layer": 6,
+        "constant_neurons": 0,
+        "total_neurons": 256
+      },
+      {
+        "layer": 7,
+        "constant_neurons": 0,
+        "total_neurons": 256
+      },
+      {
+        "layer": 8,
+        "constant_neurons": 0,
+        "total_neurons": 128
+      },
+      {
+        "layer": 9,
+        "constant_neurons": 0,
+        "total_neurons": 128
+      },
+      {
+        "layer": 10,
+        "constant_neurons": 0,
+        "total_neurons": 64
+      },
+      {
+        "layer": 11,
+        "constant_neurons": 0,
+        "total_neurons": 64
+      },
+      {
+        "layer": 12,
+        "constant_neurons": 0,
+        "total_neurons": 32
+      },
+      {
+        "layer": 13,
+        "constant_neurons": 0,
+        "total_neurons": 32
+      },
+      {
+        "layer": 14,
+        "constant_neurons": 0,
+        "total_neurons": 16
+      },
+      {
+        "layer": 15,
+        "constant_neurons": 0,
+        "total_neurons": 16
+      },
+      {
+        "layer": 16,
+        "constant_neurons": 0,
+        "total_neurons": 8
+      },
+      {
+        "layer": 17,
+        "constant_neurons": 0,
+        "total_neurons": 8
+      },
+      {
+        "layer": 18,
+        "constant_neurons": 0,
+        "total_neurons": 4
+      },
+      {
+        "layer": 19,
+        "constant_neurons": 0,
+        "total_neurons": 4
+      },
+      {
+        "layer": 20,
+        "constant_neurons": 0,
+        "total_neurons": 2
+      },
+      {
+        "layer": 21,
+        "constant_neurons": 0,
+        "total_neurons": 2
+      },
+      {
+        "layer": 22,
+        "constant_neurons": 0,
+        "total_neurons": 1
+      },
+      {
+        "layer": 23,
+        "constant_neurons": 0,
+        "total_neurons": 1
+      }
+    ],
+    "initial_output_std": 0.23875489830970764,
+    "parameter_count": 46460,
+    "final_nonzero_count": 46460,
+    "hidden_widths": [
+      240,
+      120,
+      1120,
+      560,
+      512,
+      512,
+      256,
+      256,
+      128,
+      128,
+      64,
+      64,
+      32,
+      32,
+      16,
+      16,
+      8,
+      8,
+      4,
+      4,
+      2,
+      2,
+      1,
+      1
+    ],
+    "best_epoch": 79,
+    "epochs_run": 80,
+    "best_validation_loss": 0.2487204670906067,
+    "training_seconds": 40.33547956099983,
+    "count_loss_scale": 1.0
+  },
+  {
+    "k": 16,
+    "q": 4,
+    "task": "detect",
+    "multiplier": 5,
+    "seed": 43,
+    "initialization_seed": 43,
+    "initialization_attempts": 1,
+    "initialization": "calibrated",
+    "activation_calibration": [
+      {
+        "layer": 0,
+        "constant_neurons": 0,
+        "total_neurons": 240
+      },
+      {
+        "layer": 1,
+        "constant_neurons": 0,
+        "total_neurons": 120
+      },
+      {
+        "layer": 2,
+        "constant_neurons": 0,
+        "total_neurons": 1120
+      },
+      {
+        "layer": 3,
+        "constant_neurons": 0,
+        "total_neurons": 560
+      },
+      {
+        "layer": 4,
+        "constant_neurons": 0,
+        "total_neurons": 512
+      },
+      {
+        "layer": 5,
+        "constant_neurons": 0,
+        "total_neurons": 512
+      },
+      {
+        "layer": 6,
+        "constant_neurons": 0,
+        "total_neurons": 256
+      },
+      {
+        "layer": 7,
+        "constant_neurons": 0,
+        "total_neurons": 256
+      },
+      {
+        "layer": 8,
+        "constant_neurons": 0,
+        "total_neurons": 128
+      },
+      {
+        "layer": 9,
+        "constant_neurons": 0,
+        "total_neurons": 128
+      },
+      {
+        "layer": 10,
+        "constant_neurons": 0,
+        "total_neurons": 64
+      },
+      {
+        "layer": 11,
+        "constant_neurons": 0,
+        "total_neurons": 64
+      },
+      {
+        "layer": 12,
+        "constant_neurons": 0,
+        "total_neurons": 32
+      },
+      {
+        "layer": 13,
+        "constant_neurons": 0,
+        "total_neurons": 32
+      },
+      {
+        "layer": 14,
+        "constant_neurons": 0,
+        "total_neurons": 16
+      },
+      {
+        "layer": 15,
+        "constant_neurons": 0,
+        "total_neurons": 16
+      },
+      {
+        "layer": 16,
+        "constant_neurons": 0,
+        "total_neurons": 8
+      },
+      {
+        "layer": 17,
+        "constant_neurons": 0,
+        "total_neurons": 8
+      },
+      {
+        "layer": 18,
+        "constant_neurons": 0,
+        "total_neurons": 4
+      },
+      {
+        "layer": 19,
+        "constant_neurons": 0,
+        "total_neurons": 4
+      },
+      {
+        "layer": 20,
+        "constant_neurons": 0,
+        "total_neurons": 2
+      },
+      {
+        "layer": 21,
+        "constant_neurons": 0,
+        "total_neurons": 2
+      },
+      {
+        "layer": 22,
+        "constant_neurons": 0,
+        "total_neurons": 1
+      },
+      {
+        "layer": 23,
+        "constant_neurons": 0,
+        "total_neurons": 1
+      }
+    ],
+    "initial_output_std": 0.8260465264320374,
+    "parameter_count": 46460,
+    "final_nonzero_count": 46460,
+    "hidden_widths": [
+      240,
+      120,
+      1120,
+      560,
+      512,
+      512,
+      256,
+      256,
+      128,
+      128,
+      64,
+      64,
+      32,
+      32,
+      16,
+      16,
+      8,
+      8,
+      4,
+      4,
+      2,
+      2,
+      1,
+      1
+    ],
+    "best_epoch": 65,
+    "epochs_run": 80,
+    "best_validation_loss": 0.3587421476840973,
+    "training_seconds": 40.45796978399994,
+    "count_loss_scale": 1.0
+  },
+  {
+    "k": 16,
+    "q": 4,
+    "task": "count",
+    "multiplier": 1,
+    "seed": 17,
+    "initialization_seed": 17,
+    "initialization_attempts": 1,
+    "initialization": "calibrated",
+    "activation_calibration": [
+      {
+        "layer": 0,
+        "constant_neurons": 0,
+        "total_neurons": 240
+      },
+      {
+        "layer": 1,
+        "constant_neurons": 0,
+        "total_neurons": 120
+      },
+      {
+        "layer": 2,
+        "constant_neurons": 0,
+        "total_neurons": 1120
+      },
+      {
+        "layer": 3,
+        "constant_neurons": 0,
+        "total_neurons": 560
+      }
+    ],
+    "initial_output_std": 0.08402375876903534,
+    "parameter_count": 5200,
+    "final_nonzero_count": 5200,
+    "hidden_widths": [
+      240,
+      120,
+      1120,
+      560
+    ],
+    "best_epoch": 34,
+    "epochs_run": 49,
+    "best_validation_loss": 0.48232585191726685,
+    "training_seconds": 11.428253207000125,
+    "count_loss_scale": 2.679694890975952
+  },
+  {
+    "k": 16,
+    "q": 4,
+    "task": "count",
+    "multiplier": 1,
+    "seed": 29,
+    "initialization_seed": 29,
+    "initialization_attempts": 1,
+    "initialization": "calibrated",
+    "activation_calibration": [
+      {
+        "layer": 0,
+        "constant_neurons": 0,
+        "total_neurons": 240
+      },
+      {
+        "layer": 1,
+        "constant_neurons": 0,
+        "total_neurons": 120
+      },
+      {
+        "layer": 2,
+        "constant_neurons": 0,
+        "total_neurons": 1120
+      },
+      {
+        "layer": 3,
+        "constant_neurons": 0,
+        "total_neurons": 560
+      }
+    ],
+    "initial_output_std": 0.08610331267118454,
+    "parameter_count": 5200,
+    "final_nonzero_count": 5200,
+    "hidden_widths": [
+      240,
+      120,
+      1120,
+      560
+    ],
+    "best_epoch": 39,
+    "epochs_run": 54,
+    "best_validation_loss": 0.462136447429657,
+    "training_seconds": 13.859075662999658,
+    "count_loss_scale": 2.679694890975952
+  },
+  {
+    "k": 16,
+    "q": 4,
+    "task": "count",
+    "multiplier": 1,
+    "seed": 43,
+    "initialization_seed": 43,
+    "initialization_attempts": 1,
+    "initialization": "calibrated",
+    "activation_calibration": [
+      {
+        "layer": 0,
+        "constant_neurons": 0,
+        "total_neurons": 240
+      },
+      {
+        "layer": 1,
+        "constant_neurons": 0,
+        "total_neurons": 120
+      },
+      {
+        "layer": 2,
+        "constant_neurons": 0,
+        "total_neurons": 1120
+      },
+      {
+        "layer": 3,
+        "constant_neurons": 0,
+        "total_neurons": 560
+      }
+    ],
+    "initial_output_std": 0.08214189857244492,
+    "parameter_count": 5200,
+    "final_nonzero_count": 5200,
+    "hidden_widths": [
+      240,
+      120,
+      1120,
+      560
+    ],
+    "best_epoch": 25,
+    "epochs_run": 40,
+    "best_validation_loss": 0.5019622445106506,
+    "training_seconds": 10.11660175299994,
+    "count_loss_scale": 2.679694890975952
+  },
+  {
+    "k": 16,
+    "q": 4,
+    "task": "count",
+    "multiplier": 5,
+    "seed": 17,
+    "initialization_seed": 17,
+    "initialization_attempts": 1,
+    "initialization": "calibrated",
+    "activation_calibration": [
+      {
+        "layer": 0,
+        "constant_neurons": 0,
+        "total_neurons": 240
+      },
+      {
+        "layer": 1,
+        "constant_neurons": 0,
+        "total_neurons": 120
+      },
+      {
+        "layer": 2,
+        "constant_neurons": 0,
+        "total_neurons": 1120
+      },
+      {
+        "layer": 3,
+        "constant_neurons": 0,
+        "total_neurons": 560
+      }
+    ],
+    "initial_output_std": 0.1743953675031662,
+    "parameter_count": 26000,
+    "final_nonzero_count": 26000,
+    "hidden_widths": [
+      240,
+      120,
+      1120,
+      560
+    ],
+    "best_epoch": 18,
+    "epochs_run": 33,
+    "best_validation_loss": 0.4780246615409851,
+    "training_seconds": 11.161566587999914,
+    "count_loss_scale": 2.679694890975952
+  },
+  {
+    "k": 16,
+    "q": 4,
+    "task": "count",
+    "multiplier": 5,
+    "seed": 29,
+    "initialization_seed": 29,
+    "initialization_attempts": 1,
+    "initialization": "calibrated",
+    "activation_calibration": [
+      {
+        "layer": 0,
+        "constant_neurons": 0,
+        "total_neurons": 240
+      },
+      {
+        "layer": 1,
+        "constant_neurons": 0,
+        "total_neurons": 120
+      },
+      {
+        "layer": 2,
+        "constant_neurons": 0,
+        "total_neurons": 1120
+      },
+      {
+        "layer": 3,
+        "constant_neurons": 0,
+        "total_neurons": 560
+      }
+    ],
+    "initial_output_std": 0.17309905588626862,
+    "parameter_count": 26000,
+    "final_nonzero_count": 26000,
+    "hidden_widths": [
+      240,
+      120,
+      1120,
+      560
+    ],
+    "best_epoch": 21,
+    "epochs_run": 36,
+    "best_validation_loss": 0.4975014328956604,
+    "training_seconds": 10.910458648000258,
+    "count_loss_scale": 2.679694890975952
+  },
+  {
+    "k": 16,
+    "q": 4,
+    "task": "count",
+    "multiplier": 5,
+    "seed": 43,
+    "initialization_seed": 43,
+    "initialization_attempts": 1,
+    "initialization": "calibrated",
+    "activation_calibration": [
+      {
+        "layer": 0,
+        "constant_neurons": 0,
+        "total_neurons": 240
+      },
+      {
+        "layer": 1,
+        "constant_neurons": 0,
+        "total_neurons": 120
+      },
+      {
+        "layer": 2,
+        "constant_neurons": 0,
+        "total_neurons": 1120
+      },
+      {
+        "layer": 3,
+        "constant_neurons": 0,
+        "total_neurons": 560
+      }
+    ],
+    "initial_output_std": 0.17183172702789307,
+    "parameter_count": 26000,
+    "final_nonzero_count": 26000,
+    "hidden_widths": [
+      240,
+      120,
+      1120,
+      560
+    ],
+    "best_epoch": 20,
+    "epochs_run": 35,
+    "best_validation_loss": 0.5003841519355774,
+    "training_seconds": 8.657446291999804,
+    "count_loss_scale": 2.679694890975952
+  }
+]

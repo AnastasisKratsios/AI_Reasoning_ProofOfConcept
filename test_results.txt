@@ -1,0 +1,12 @@
+test_all_boolean_graphs_through_six_vertices (test_exact.ExactTests.test_all_boolean_graphs_through_six_vertices) ... ok
+test_exhaustive_small_real_grids (test_exact.ExactTests.test_exhaustive_small_real_grids) ... ok
+test_outside_grid_is_not_an_exactness_claim (test_exact.ExactTests.test_outside_grid_is_not_an_exactness_claim) ... ok
+test_parameter_bounds_grid_and_dense_export (test_exact.ExactTests.test_parameter_bounds_grid_and_dense_export) ... ok
+test_threshold_endpoints_and_precision_sweep (test_exact.ExactTests.test_threshold_endpoints_and_precision_sweep) ... ok
+test_topology_disjoint_splits (test_exact.ExactTests.test_topology_disjoint_splits) ... ok
+test_trained_budgets_shapes_gradients_and_no_weight_sharing (test_exact.ExactTests.test_trained_budgets_shapes_gradients_and_no_weight_sharing) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 1.246s
+
+OK

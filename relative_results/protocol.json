@@ -1,0 +1,85 @@
+{
+  "ks": [
+    6,
+    8,
+    10,
+    12,
+    14,
+    16
+  ],
+  "q": 4,
+  "n_graphs_per_k": 30,
+  "sampling_seed": 817233,
+  "training_seeds": [
+    17,
+    29,
+    43
+  ],
+  "initialization": "calibrated",
+  "colors": {
+    "NAR": "#006400",
+    "MLP 1x": "#C65D00",
+    "MLP 5x": "#4B0082"
+  },
+  "relative_error": "sum_i |prediction_i-truth_i| / sum_i |truth_i|",
+  "relative_accuracy_percent": "100 * (1-relative_error); not clipped; not exact-count success rate",
+  "aggregation": "compute each trained seed separately on identical graphs; average metrics, not predictions",
+  "sample_design": "15 triangle-free and 15 containing triangles; 30 unique held-out labeled graph topologies",
+  "scope": "exploratory synthetic test; error bars are training-seed SD, not uncertainty from graph sampling",
+  "audit": [
+    {
+      "k": 6,
+      "graphs": 30,
+      "unique_topologies": 30,
+      "positives": 15,
+      "total_triangles": 47,
+      "train_overlap": 0,
+      "validation_overlap": 0
+    },
+    {
+      "k": 8,
+      "graphs": 30,
+      "unique_topologies": 30,
+      "positives": 15,
+      "total_triangles": 48,
+      "train_overlap": 0,
+      "validation_overlap": 0
+    },
+    {
+      "k": 10,
+      "graphs": 30,
+      "unique_topologies": 30,
+      "positives": 15,
+      "total_triangles": 75,
+      "train_overlap": 0,
+      "validation_overlap": 0
+    },
+    {
+      "k": 12,
+      "graphs": 30,
+      "unique_topologies": 30,
+      "positives": 15,
+      "total_triangles": 77,
+      "train_overlap": 0,
+      "validation_overlap": 0
+    },
+    {
+      "k": 14,
+      "graphs": 30,
+      "unique_topologies": 30,
+      "positives": 15,
+      "total_triangles": 39,
+      "train_overlap": 0,
+      "validation_overlap": 0
+    },
+    {
+      "k": 16,
+      "graphs": 30,
+      "unique_topologies": 30,
+      "positives": 15,
+      "total_triangles": 55,
+      "train_overlap": 0,
+      "validation_overlap": 0
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+% Requires \usepackage{booktabs}
+\begin{table}[t]
+\centering\small
+\begin{tabular}{rccc}
+\toprule
+$k$ & NAR & MLP ($1\times$) & MLP ($5\times$) \\
+\midrule
+6 & $100.0$ & $46.3 \pm 6.0$ & $52.0 \pm 4.1$ \\
+8 & $100.0$ & $42.7 \pm 4.4$ & $41.2 \pm 4.0$ \\
+10 & $100.0$ & $43.8 \pm 4.7$ & $54.3 \pm 6.0$ \\
+12 & $100.0$ & $28.3 \pm 1.4$ & $25.1 \pm 7.1$ \\
+14 & $100.0$ & $21.8 \pm 6.2$ & $23.4 \pm 9.3$ \\
+16 & $100.0$ & $11.1 \pm 1.1$ & $23.2 \pm 1.4$ \\
+\bottomrule
+\end{tabular}
+\caption{Relative triangle-count accuracy $100(1-E_{\mathrm{rel}})$, in percent, on 30 distinct held-out graphs per $k$, where $E_{\mathrm{rel}}=\sum_i|\widehat C_i-C_i|/\sum_i C_i$. Each sample contains 15 triangle-free graphs and 15 graphs containing triangles. Learned-model entries are means $\pm$ standard deviations over three training seeds, evaluated on identical inputs. The constructed NAR counter uses the sum-readout extension; $q=4$.}
+\label{tab:triangle_relative_accuracy}
+\end{table}

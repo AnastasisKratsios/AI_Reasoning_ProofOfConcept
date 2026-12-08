@@ -1,0 +1,542 @@
+[
+  {
+    "file": "results/checkpoints/k10_count_1x_seed17.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "results/checkpoints/k10_count_1x_seed29.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "results/checkpoints/k10_count_1x_seed43.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "results/checkpoints/k10_count_5x_seed17.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "results/checkpoints/k10_count_5x_seed29.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "results/checkpoints/k10_count_5x_seed43.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "results/checkpoints/k10_detect_1x_seed17.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "results/checkpoints/k10_detect_1x_seed29.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "results/checkpoints/k10_detect_1x_seed43.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "results/checkpoints/k10_detect_5x_seed17.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "results/checkpoints/k10_detect_5x_seed29.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "results/checkpoints/k10_detect_5x_seed43.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "results/checkpoints/k6_count_1x_seed17.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "results/checkpoints/k6_count_1x_seed29.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "results/checkpoints/k6_count_1x_seed43.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "results/checkpoints/k6_count_5x_seed17.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "results/checkpoints/k6_count_5x_seed29.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "results/checkpoints/k6_count_5x_seed43.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "results/checkpoints/k6_detect_1x_seed17.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "results/checkpoints/k6_detect_1x_seed29.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "results/checkpoints/k6_detect_1x_seed43.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "results/checkpoints/k6_detect_5x_seed17.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "results/checkpoints/k6_detect_5x_seed29.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "results/checkpoints/k6_detect_5x_seed43.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "results/checkpoints/k8_count_1x_seed17.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "results/checkpoints/k8_count_1x_seed29.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "results/checkpoints/k8_count_1x_seed43.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "results/checkpoints/k8_count_5x_seed17.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "results/checkpoints/k8_count_5x_seed29.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "results/checkpoints/k8_count_5x_seed43.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "results/checkpoints/k8_detect_1x_seed17.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "results/checkpoints/k8_detect_1x_seed29.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "results/checkpoints/k8_detect_1x_seed43.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "results/checkpoints/k8_detect_5x_seed17.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "results/checkpoints/k8_detect_5x_seed29.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "results/checkpoints/k8_detect_5x_seed43.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "calibrated_results/checkpoints/k10_count_1x_seed17.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "calibrated_results/checkpoints/k10_count_1x_seed29.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "calibrated_results/checkpoints/k10_count_1x_seed43.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "calibrated_results/checkpoints/k10_count_5x_seed17.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "calibrated_results/checkpoints/k10_count_5x_seed29.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "calibrated_results/checkpoints/k10_count_5x_seed43.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "calibrated_results/checkpoints/k10_detect_1x_seed17.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "calibrated_results/checkpoints/k10_detect_1x_seed29.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "calibrated_results/checkpoints/k10_detect_1x_seed43.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "calibrated_results/checkpoints/k10_detect_5x_seed17.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "calibrated_results/checkpoints/k10_detect_5x_seed29.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "calibrated_results/checkpoints/k10_detect_5x_seed43.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "calibrated_results/checkpoints/k12_count_1x_seed17.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "calibrated_results/checkpoints/k12_count_1x_seed29.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "calibrated_results/checkpoints/k12_count_1x_seed43.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "calibrated_results/checkpoints/k12_count_5x_seed17.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "calibrated_results/checkpoints/k12_count_5x_seed29.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "calibrated_results/checkpoints/k12_count_5x_seed43.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "calibrated_results/checkpoints/k12_detect_1x_seed17.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "calibrated_results/checkpoints/k12_detect_1x_seed29.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "calibrated_results/checkpoints/k12_detect_1x_seed43.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "calibrated_results/checkpoints/k12_detect_5x_seed17.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "calibrated_results/checkpoints/k12_detect_5x_seed29.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "calibrated_results/checkpoints/k12_detect_5x_seed43.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "calibrated_results/checkpoints/k14_count_1x_seed17.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "calibrated_results/checkpoints/k14_count_1x_seed29.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "calibrated_results/checkpoints/k14_count_1x_seed43.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "calibrated_results/checkpoints/k14_count_5x_seed17.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "calibrated_results/checkpoints/k14_count_5x_seed29.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "calibrated_results/checkpoints/k14_count_5x_seed43.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "calibrated_results/checkpoints/k14_detect_1x_seed17.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "calibrated_results/checkpoints/k14_detect_1x_seed29.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "calibrated_results/checkpoints/k14_detect_1x_seed43.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "calibrated_results/checkpoints/k14_detect_5x_seed17.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "calibrated_results/checkpoints/k14_detect_5x_seed29.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "calibrated_results/checkpoints/k14_detect_5x_seed43.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "calibrated_results/checkpoints/k16_count_1x_seed17.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "calibrated_results/checkpoints/k16_count_1x_seed29.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "calibrated_results/checkpoints/k16_count_1x_seed43.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "calibrated_results/checkpoints/k16_count_5x_seed17.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "calibrated_results/checkpoints/k16_count_5x_seed29.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "calibrated_results/checkpoints/k16_count_5x_seed43.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "calibrated_results/checkpoints/k16_detect_1x_seed17.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "calibrated_results/checkpoints/k16_detect_1x_seed29.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "calibrated_results/checkpoints/k16_detect_1x_seed43.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "calibrated_results/checkpoints/k16_detect_5x_seed17.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "calibrated_results/checkpoints/k16_detect_5x_seed29.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "calibrated_results/checkpoints/k16_detect_5x_seed43.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "calibrated_results/checkpoints/k6_count_1x_seed17.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "calibrated_results/checkpoints/k6_count_1x_seed29.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "calibrated_results/checkpoints/k6_count_1x_seed43.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "calibrated_results/checkpoints/k6_count_5x_seed17.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "calibrated_results/checkpoints/k6_count_5x_seed29.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "calibrated_results/checkpoints/k6_count_5x_seed43.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "calibrated_results/checkpoints/k6_detect_1x_seed17.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "calibrated_results/checkpoints/k6_detect_1x_seed29.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "calibrated_results/checkpoints/k6_detect_1x_seed43.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "calibrated_results/checkpoints/k6_detect_5x_seed17.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "calibrated_results/checkpoints/k6_detect_5x_seed29.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "calibrated_results/checkpoints/k6_detect_5x_seed43.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "calibrated_results/checkpoints/k8_count_1x_seed17.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "calibrated_results/checkpoints/k8_count_1x_seed29.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "calibrated_results/checkpoints/k8_count_1x_seed43.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "calibrated_results/checkpoints/k8_count_5x_seed17.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "calibrated_results/checkpoints/k8_count_5x_seed29.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "calibrated_results/checkpoints/k8_count_5x_seed43.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "calibrated_results/checkpoints/k8_detect_1x_seed17.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "calibrated_results/checkpoints/k8_detect_1x_seed29.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "calibrated_results/checkpoints/k8_detect_1x_seed43.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "calibrated_results/checkpoints/k8_detect_5x_seed17.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "calibrated_results/checkpoints/k8_detect_5x_seed29.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  },
+  {
+    "file": "calibrated_results/checkpoints/k8_detect_5x_seed43.pt",
+    "matching_predictions": 1024,
+    "maximum_difference": 0.0
+  }
+]

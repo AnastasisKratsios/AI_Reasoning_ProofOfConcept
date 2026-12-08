@@ -1,0 +1,140 @@
+[
+  {
+    "k": 6,
+    "q": 4,
+    "task": "detect",
+    "input_dim": 15,
+    "triangle_slots": 20,
+    "hidden_layers": 14,
+    "hidden_widths": [
+      30,
+      15,
+      40,
+      20,
+      16,
+      16,
+      8,
+      8,
+      4,
+      4,
+      2,
+      2,
+      1,
+      1
+    ],
+    "parameters": 374,
+    "nonzero_parameters": 374,
+    "theorem_bound": 430
+  },
+  {
+    "k": 6,
+    "q": 4,
+    "task": "count",
+    "input_dim": 15,
+    "triangle_slots": 20,
+    "hidden_layers": 4,
+    "hidden_widths": [
+      30,
+      15,
+      40,
+      20
+    ],
+    "parameters": 250,
+    "nonzero_parameters": 250,
+    "theorem_bound": 250
+  },
+  {
+    "k": 8,
+    "q": 4,
+    "task": "detect",
+    "input_dim": 28,
+    "triangle_slots": 56,
+    "hidden_layers": 16,
+    "hidden_widths": [
+      56,
+      28,
+      112,
+      56,
+      32,
+      32,
+      16,
+      16,
+      8,
+      8,
+      4,
+      4,
+      2,
+      2,
+      1,
+      1
+    ],
+    "parameters": 868,
+    "nonzero_parameters": 868,
+    "theorem_bound": 1120
+  },
+  {
+    "k": 8,
+    "q": 4,
+    "task": "count",
+    "input_dim": 28,
+    "triangle_slots": 56,
+    "hidden_layers": 4,
+    "hidden_widths": [
+      56,
+      28,
+      112,
+      56
+    ],
+    "parameters": 616,
+    "nonzero_parameters": 616,
+    "theorem_bound": 616
+  },
+  {
+    "k": 10,
+    "q": 4,
+    "task": "detect",
+    "input_dim": 45,
+    "triangle_slots": 120,
+    "hidden_layers": 18,
+    "hidden_widths": [
+      90,
+      45,
+      240,
+      120,
+      64,
+      64,
+      32,
+      32,
+      16,
+      16,
+      8,
+      8,
+      4,
+      4,
+      2,
+      2,
+      1,
+      1
+    ],
+    "parameters": 1738,
+    "nonzero_parameters": 1738,
+    "theorem_bound": 2310
+  },
+  {
+    "k": 10,
+    "q": 4,
+    "task": "count",
+    "input_dim": 45,
+    "triangle_slots": 120,
+    "hidden_layers": 4,
+    "hidden_widths": [
+      90,
+      45,
+      240,
+      120
+    ],
+    "parameters": 1230,
+    "nonzero_parameters": 1230,
+    "theorem_bound": 1230
+  }
+]

@@ -1,0 +1,41 @@
+[
+  {
+    "k": 6,
+    "unique_topologies": [
+      2878,
+      692,
+      1212
+    ],
+    "pairwise_topology_overlaps": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "k": 8,
+    "unique_topologies": [
+      3822,
+      941,
+      1791
+    ],
+    "pairwise_topology_overlaps": [
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "k": 10,
+    "unique_topologies": [
+      4001,
+      985,
+      1992
+    ],
+    "pairwise_topology_overlaps": [
+      0,
+      0,
+      0
+    ]
+  }
+]

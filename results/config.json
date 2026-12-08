@@ -1,0 +1,41 @@
+{
+  "ks": [
+    6,
+    8,
+    10
+  ],
+  "q": 4,
+  "seeds": [
+    17,
+    29,
+    43
+  ],
+  "multipliers": [
+    1,
+    5
+  ],
+  "tasks": [
+    "detect",
+    "count"
+  ],
+  "train_size": 4096,
+  "validation_size": 1024,
+  "test_size": 2048,
+  "epochs": 80,
+  "patience": 15,
+  "batch_size": 256,
+  "lr": 0.001,
+  "threads": 1,
+  "device": "cpu",
+  "out": "results",
+  "environment": {
+    "python": "3.12.16",
+    "torch": "2.15.0+cpu",
+    "numpy": "2.3.5",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "cuda_available": false
+  },
+  "data_seed": 20261208,
+  "split": "labeled-topology hash: 70% train / 15% validation / 15% test",
+  "total_elapsed_seconds": 103.43212033100008
+}
